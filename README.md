@@ -18,4 +18,4 @@ O projeto nao precisa de build. No Vercel, selecione este repositorio e mantenha
 
 - Arquivo: `painel_cidadao.user_demands_oficial.csv`
 - Periodo: 2019 a 2026
-- Observacao: os dados possuem granularidade mensal; 2026 contem registros de janeiro a setembro.
+- Observacao: os dados possuem granularidade mensal; 2026 contem registros de janeiro a outubro.
