@@ -584,7 +584,9 @@
   }
 
   function exportCsv() {
-    const rows = [...filterRecords()].sort((a, b) => b.total - a.total);
+    const rows = [...filterRecords()].sort(
+      (a, b) => a.year - b.year || a.month - b.month || b.total - a.total || String(a.service).localeCompare(String(b.service), "pt-BR"),
+    );
     if (!rows.length) return;
 
     const header = ["Servico", "Sistema", "Ano", "Mes", "Canal", "Total"];
