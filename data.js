@@ -1,11 +1,11 @@
 window.PAINEL_CIDADAO_DATA = {
   "source": "painel_cidadao.user_demands_oficial.csv",
   "sheet": "painel_cidadao user_demands_oficial",
-  "note": "Dados de 2026 atualizados até outubro, conforme a cobertura do arquivo oficial.",
-  "generatedAt": "2026-11-04",
+  "note": "Dados de 2026 atualizados até novembro, conforme a cobertura do arquivo oficial.",
+  "generatedAt": "2026-12-01",
   "records": [
     {
-      "total": 23175,
+      "total": 23189,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2019,
@@ -13,7 +13,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 14825,
+      "total": 14835,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -21,7 +21,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 13226,
+      "total": 13277,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2019,
@@ -37,7 +37,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5685,
+      "total": 5689,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
@@ -53,7 +53,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1400,
+      "total": 1403,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2019,
@@ -77,7 +77,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 805,
+      "total": 806,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2019,
@@ -85,7 +85,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 705,
+      "total": 706,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2019,
@@ -101,7 +101,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 430,
+      "total": 431,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -133,7 +133,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 121,
+      "total": 122,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -141,7 +141,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 75,
+      "total": 76,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2019,
@@ -199,14 +199,6 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 14,
       "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
-      "year": 2019,
-      "month": 1,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 14,
-      "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
       "month": 1,
@@ -216,6 +208,14 @@ window.PAINEL_CIDADAO_DATA = {
       "total": 14,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2019,
+      "month": 1,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 14,
+      "app_name": "cnh",
+      "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
       "month": 1,
       "demand_channel": "Não identificado"
@@ -261,7 +261,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 22559,
+      "total": 22566,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2019,
@@ -269,7 +269,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 12715,
+      "total": 12752,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2019,
@@ -277,7 +277,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 12219,
+      "total": 12227,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -285,7 +285,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7033,
+      "total": 7036,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2019,
@@ -293,7 +293,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4743,
+      "total": 4747,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
@@ -301,7 +301,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1697,
+      "total": 1698,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2019,
@@ -309,7 +309,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1236,
+      "total": 1239,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2019,
@@ -317,7 +317,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1105,
+      "total": 1111,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2019,
@@ -333,7 +333,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 750,
+      "total": 751,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2019,
@@ -349,7 +349,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 394,
+      "total": 393,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -415,18 +415,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 39,
       "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
-      "year": 2019,
-      "month": 2,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 38,
-      "app_name": "cnh",
       "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2019,
       "month": 2,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 39,
+      "app_name": "cnh",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "year": 2019,
+      "month": 2,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 35,
@@ -495,7 +495,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 2,
       "app_name": "veiculo",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "service": "Emitir 1ª via da Carteira de Identidade Nacional (CIN)",
       "year": 2019,
       "month": 2,
       "demand_channel": "Presencial"
@@ -503,7 +503,15 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 2,
       "app_name": "veiculo",
-      "service": "Emitir 1ª via da Carteira de Identidade Nacional (CIN)",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2019,
+      "month": 2,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 1,
+      "app_name": "veiculo",
+      "service": "Obter Certificado de Segurança Contra Incêndio e Pânico – CSCIP (Procedimento Simplificado)",
       "year": 2019,
       "month": 2,
       "demand_channel": "Presencial"
@@ -517,15 +525,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1,
-      "app_name": "veiculo",
-      "service": "Obter Certificado de Segurança Contra Incêndio e Pânico – CSCIP (Procedimento Simplificado)",
-      "year": 2019,
-      "month": 2,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 23205,
+      "total": 23209,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2019,
@@ -533,7 +533,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 12854,
+      "total": 12903,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2019,
@@ -541,7 +541,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 11655,
+      "total": 11660,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -549,7 +549,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6808,
+      "total": 6810,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2019,
@@ -573,7 +573,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1332,
+      "total": 1338,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2019,
@@ -581,7 +581,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1095,
+      "total": 1104,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2019,
@@ -597,7 +597,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 643,
+      "total": 642,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -613,7 +613,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 343,
+      "total": 344,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -621,7 +621,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 327,
+      "total": 328,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -645,7 +645,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 119,
+      "total": 120,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2019,
@@ -742,6 +742,14 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 6,
+      "app_name": "veiculo",
+      "service": "Obter Certificado de Segurança Contra Incêndio e Pânico – CSCIP (Procedimento Simplificado)",
+      "year": 2019,
+      "month": 3,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 6,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
@@ -749,9 +757,9 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 6,
+      "total": 3,
       "app_name": "veiculo",
-      "service": "Obter Certificado de Segurança Contra Incêndio e Pânico – CSCIP (Procedimento Simplificado)",
+      "service": "Emitir 1ª via da Carteira de Identidade Nacional (CIN)",
       "year": 2019,
       "month": 3,
       "demand_channel": "Presencial"
@@ -763,14 +771,6 @@ window.PAINEL_CIDADAO_DATA = {
       "year": 2019,
       "month": 3,
       "demand_channel": "Não identificado"
-    },
-    {
-      "total": 3,
-      "app_name": "veiculo",
-      "service": "Emitir 1ª via da Carteira de Identidade Nacional (CIN)",
-      "year": 2019,
-      "month": 3,
-      "demand_channel": "Presencial"
     },
     {
       "total": 3,
@@ -789,7 +789,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 25096,
+      "total": 25106,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2019,
@@ -797,7 +797,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 13550,
+      "total": 13575,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2019,
@@ -805,7 +805,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 10833,
+      "total": 10844,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -813,7 +813,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7430,
+      "total": 7429,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2019,
@@ -821,7 +821,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4626,
+      "total": 4632,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
@@ -837,7 +837,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1315,
+      "total": 1319,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2019,
@@ -845,7 +845,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1224,
+      "total": 1231,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2019,
@@ -853,7 +853,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1075,
+      "total": 1082,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2019,
@@ -893,7 +893,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 367,
+      "total": 369,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -999,10 +999,10 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
       "month": 4,
-      "demand_channel": "Não identificado"
+      "demand_channel": "Digital"
     },
     {
       "total": 3,
@@ -1014,19 +1014,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 3,
-      "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
-      "year": 2019,
-      "month": 4,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 3,
       "app_name": "veiculo",
       "service": "Obter Certificado de Segurança Contra Incêndio e Pânico – CSCIP (Procedimento Simplificado)",
       "year": 2019,
       "month": 4,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 3,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2019,
+      "month": 4,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 2,
@@ -1037,7 +1037,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 26051,
+      "total": 26065,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2019,
@@ -1045,7 +1045,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 13910,
+      "total": 13951,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2019,
@@ -1053,7 +1053,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 11226,
+      "total": 11235,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -1069,7 +1069,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4537,
+      "total": 4540,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
@@ -1085,7 +1085,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1380,
+      "total": 1388,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2019,
@@ -1093,7 +1093,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1310,
+      "total": 1319,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2019,
@@ -1149,7 +1149,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 198,
+      "total": 200,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2019,
@@ -1239,7 +1239,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 5,
       "app_name": "veiculo",
-      "service": "Obter Certificado de Segurança Contra Incêndio e Pânico – CSCIP (Procedimento Simplificado)",
+      "service": "Emitir 1ª via da Carteira de Identidade Nacional (CIN)",
       "year": 2019,
       "month": 5,
       "demand_channel": "Presencial"
@@ -1247,7 +1247,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 5,
       "app_name": "veiculo",
-      "service": "Emitir 1ª via da Carteira de Identidade Nacional (CIN)",
+      "service": "Obter Certificado de Segurança Contra Incêndio e Pânico – CSCIP (Procedimento Simplificado)",
       "year": 2019,
       "month": 5,
       "demand_channel": "Presencial"
@@ -1293,7 +1293,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 21151,
+      "total": 21157,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2019,
@@ -1301,7 +1301,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 11499,
+      "total": 11541,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2019,
@@ -1309,7 +1309,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8911,
+      "total": 8917,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -1333,7 +1333,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1783,
+      "total": 1785,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2019,
@@ -1341,7 +1341,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1409,
+      "total": 1415,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2019,
@@ -1349,7 +1349,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1200,
+      "total": 1202,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2019,
@@ -1357,7 +1357,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1194,
+      "total": 1199,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2019,
@@ -1373,7 +1373,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 616,
+      "total": 617,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -1381,7 +1381,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 364,
+      "total": 363,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -1397,7 +1397,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 306,
+      "total": 307,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -1429,7 +1429,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 99,
+      "total": 101,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2019,
@@ -1487,18 +1487,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 6,
       "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2019,
-      "month": 6,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 6,
-      "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
       "month": 6,
       "demand_channel": "Digital"
+    },
+    {
+      "total": 6,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2019,
+      "month": 6,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 5,
@@ -1507,14 +1507,6 @@ window.PAINEL_CIDADAO_DATA = {
       "year": 2019,
       "month": 6,
       "demand_channel": "Presencial"
-    },
-    {
-      "total": 4,
-      "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
-      "year": 2019,
-      "month": 6,
-      "demand_channel": "Não identificado"
     },
     {
       "total": 4,
@@ -1528,6 +1520,14 @@ window.PAINEL_CIDADAO_DATA = {
       "total": 4,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2019,
+      "month": 6,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 4,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
       "month": 6,
       "demand_channel": "Não identificado"
@@ -1557,7 +1557,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 26604,
+      "total": 26616,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2019,
@@ -1565,7 +1565,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 14875,
+      "total": 14928,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2019,
@@ -1573,7 +1573,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 11942,
+      "total": 11947,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -1581,7 +1581,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8001,
+      "total": 8003,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2019,
@@ -1589,7 +1589,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4760,
+      "total": 4764,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
@@ -1605,7 +1605,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1477,
+      "total": 1480,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2019,
@@ -1613,7 +1613,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1401,
+      "total": 1405,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2019,
@@ -1621,7 +1621,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1088,
+      "total": 1089,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2019,
@@ -1669,7 +1669,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 243,
+      "total": 245,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2019,
@@ -1693,7 +1693,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 103,
+      "total": 104,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2019,
@@ -1757,7 +1757,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 7,
+      "total": 8,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -1783,7 +1783,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 4,
       "app_name": "veiculo",
-      "service": "Obter Certificado de Segurança Contra Incêndio e Pânico – CSCIP (Procedimento Simplificado)",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2019,
       "month": 7,
       "demand_channel": "Presencial"
@@ -1791,7 +1791,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 4,
       "app_name": "veiculo",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "service": "Obter Certificado de Segurança Contra Incêndio e Pânico – CSCIP (Procedimento Simplificado)",
       "year": 2019,
       "month": 7,
       "demand_channel": "Presencial"
@@ -1823,7 +1823,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2019,
       "month": 7,
       "demand_channel": "Digital"
@@ -1831,13 +1831,13 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2019,
       "month": 7,
       "demand_channel": "Digital"
     },
     {
-      "total": 25406,
+      "total": 25413,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2019,
@@ -1845,7 +1845,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 14485,
+      "total": 14533,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2019,
@@ -1853,7 +1853,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 11296,
+      "total": 11311,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -1869,7 +1869,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4454,
+      "total": 4459,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
@@ -1877,7 +1877,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2052,
+      "total": 2053,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2019,
@@ -1885,7 +1885,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1469,
+      "total": 1479,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2019,
@@ -1893,7 +1893,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1363,
+      "total": 1366,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2019,
@@ -1901,7 +1901,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1150,
+      "total": 1169,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2019,
@@ -1909,7 +1909,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1060,
+      "total": 1062,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2019,
@@ -1917,7 +1917,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 814,
+      "total": 812,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -1973,7 +1973,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 84,
+      "total": 85,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2019,
@@ -1989,7 +1989,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 46,
+      "total": 47,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2019,
@@ -2031,18 +2031,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 10,
       "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2019,
-      "month": 8,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 10,
-      "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
       "month": 8,
       "demand_channel": "Digital"
+    },
+    {
+      "total": 10,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2019,
+      "month": 8,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 8,
@@ -2086,19 +2086,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 2,
-      "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
-      "year": 2019,
-      "month": 8,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 2,
       "app_name": "veiculo",
       "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2019,
       "month": 8,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 2,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2019,
+      "month": 8,
+      "demand_channel": "Digital"
     },
     {
       "total": 1,
@@ -2109,7 +2109,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 24080,
+      "total": 24088,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2019,
@@ -2117,7 +2117,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 14186,
+      "total": 14227,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2019,
@@ -2125,7 +2125,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 11012,
+      "total": 11019,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -2141,7 +2141,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5013,
+      "total": 5019,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
@@ -2149,7 +2149,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1846,
+      "total": 1850,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2019,
@@ -2157,7 +2157,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1319,
+      "total": 1326,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2019,
@@ -2165,7 +2165,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1243,
+      "total": 1251,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2019,
@@ -2173,7 +2173,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1122,
+      "total": 1123,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2019,
@@ -2181,7 +2181,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 760,
+      "total": 759,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -2197,7 +2197,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 373,
+      "total": 375,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -2221,7 +2221,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 225,
+      "total": 226,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2019,
@@ -2229,7 +2229,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 203,
+      "total": 206,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2019,
@@ -2269,7 +2269,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 38,
+      "total": 39,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2019,
@@ -2295,7 +2295,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 9,
       "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
       "month": 9,
       "demand_channel": "Não identificado"
@@ -2303,13 +2303,13 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 9,
       "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2019,
       "month": 9,
       "demand_channel": "Não identificado"
     },
     {
-      "total": 7,
+      "total": 8,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -2365,7 +2365,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 25741,
+      "total": 25752,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2019,
@@ -2373,7 +2373,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 14845,
+      "total": 14893,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2019,
@@ -2381,7 +2381,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 11791,
+      "total": 11800,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -2389,7 +2389,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8294,
+      "total": 8298,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2019,
@@ -2397,7 +2397,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5218,
+      "total": 5220,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
@@ -2413,7 +2413,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1508,
+      "total": 1511,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2019,
@@ -2421,7 +2421,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1481,
+      "total": 1489,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2019,
@@ -2429,7 +2429,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1276,
+      "total": 1277,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2019,
@@ -2437,7 +2437,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 846,
+      "total": 847,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -2461,7 +2461,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 329,
+      "total": 330,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -2485,7 +2485,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 129,
+      "total": 130,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2019,
@@ -2533,7 +2533,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 29,
+      "total": 30,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2019,
@@ -2615,7 +2615,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2019,
       "month": 10,
       "demand_channel": "Digital"
@@ -2623,13 +2623,13 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
       "month": 10,
       "demand_channel": "Digital"
     },
     {
-      "total": 23572,
+      "total": 23581,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2019,
@@ -2637,7 +2637,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 13621,
+      "total": 13674,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2019,
@@ -2645,7 +2645,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 11014,
+      "total": 11020,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -2653,7 +2653,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7712,
+      "total": 7714,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2019,
@@ -2661,7 +2661,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3706,
+      "total": 3708,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
@@ -2669,7 +2669,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1627,
+      "total": 1629,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2019,
@@ -2677,7 +2677,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1382,
+      "total": 1385,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2019,
@@ -2685,7 +2685,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1300,
+      "total": 1305,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2019,
@@ -2693,7 +2693,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1111,
+      "total": 1113,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2019,
@@ -2709,7 +2709,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 430,
+      "total": 428,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -2749,7 +2749,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 102,
+      "total": 103,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2019,
@@ -2838,6 +2838,14 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 5,
+      "app_name": "cnh",
+      "service": "Solicitar Primeira Habilitação - CNH",
+      "year": 2019,
+      "month": 11,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 5,
       "app_name": "veiculo",
       "service": "Emitir 1ª via da Carteira de Identidade Nacional (CIN)",
       "year": 2019,
@@ -2845,9 +2853,9 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5,
+      "total": 4,
       "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
       "month": 11,
       "demand_channel": "Digital"
@@ -2861,20 +2869,20 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 4,
-      "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
-      "year": 2019,
-      "month": 11,
-      "demand_channel": "Digital"
-    },
-    {
       "total": 2,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
       "month": 11,
       "demand_channel": "Não identificado"
+    },
+    {
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2019,
+      "month": 11,
+      "demand_channel": "Digital"
     },
     {
       "total": 1,
@@ -2893,15 +2901,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2019,
-      "month": 11,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 25667,
+      "total": 25678,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2019,
@@ -2909,7 +2909,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 14599,
+      "total": 14638,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2019,
@@ -2917,7 +2917,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 10145,
+      "total": 10155,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -2933,7 +2933,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3252,
+      "total": 3257,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2019,
@@ -2941,7 +2941,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1800,
+      "total": 1809,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2019,
@@ -2957,7 +2957,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1381,
+      "total": 1383,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2019,
@@ -2973,7 +2973,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 782,
+      "total": 781,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -2981,7 +2981,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 448,
+      "total": 449,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -2989,7 +2989,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 401,
+      "total": 402,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -3005,7 +3005,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 208,
+      "total": 207,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -3045,7 +3045,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 39,
+      "total": 42,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2019,
@@ -3061,7 +3061,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 28,
+      "total": 27,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -3110,14 +3110,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 5,
-      "app_name": "divida-ativa",
-      "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
-      "year": 2019,
-      "month": 12,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 5,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2019,
@@ -3131,6 +3123,14 @@ window.PAINEL_CIDADAO_DATA = {
       "year": 2019,
       "month": 12,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 5,
+      "app_name": "divida-ativa",
+      "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
+      "year": 2019,
+      "month": 12,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 4,
@@ -3167,15 +3167,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2019,
-      "month": 12,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
       "month": 12,
       "demand_channel": "Não identificado"
@@ -3183,7 +3175,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2019,
       "month": 12,
       "demand_channel": "Não identificado"
@@ -3197,7 +3189,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 26729,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2019,
+      "month": 12,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 26741,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2020,
@@ -3205,7 +3205,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 14407,
+      "total": 14449,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2020,
@@ -3213,7 +3213,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 14230,
+      "total": 14245,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -3229,7 +3229,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6774,
+      "total": 6776,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2020,
@@ -3237,7 +3237,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1785,
+      "total": 1786,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2020,
@@ -3245,7 +3245,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1602,
+      "total": 1606,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2020,
@@ -3253,7 +3253,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1194,
+      "total": 1193,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2020,
@@ -3261,7 +3261,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 974,
+      "total": 975,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -3269,7 +3269,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 776,
+      "total": 785,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2020,
@@ -3317,7 +3317,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 132,
+      "total": 127,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -3341,7 +3341,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 64,
+      "total": 65,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2020,
@@ -3357,7 +3357,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 44,
+      "total": 45,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2020,
@@ -3391,18 +3391,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 17,
       "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
-      "year": 2020,
-      "month": 1,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 17,
-      "app_name": "cnh",
       "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2020,
       "month": 1,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 17,
+      "app_name": "cnh",
+      "service": "Solicitar Primeira Habilitação - CNH",
+      "year": 2020,
+      "month": 1,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 13,
@@ -3429,20 +3429,20 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 5,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2020,
-      "month": 1,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 5,
+      "total": 6,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
       "month": 1,
       "demand_channel": "Não identificado"
+    },
+    {
+      "total": 4,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2020,
+      "month": 1,
+      "demand_channel": "Digital"
     },
     {
       "total": 3,
@@ -3471,6 +3471,14 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2020,
+      "month": 1,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 1,
+      "app_name": "cnh",
       "service": "Solicitar Certidão de Condutor",
       "year": 2020,
       "month": 1,
@@ -3485,15 +3493,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2020,
-      "month": 1,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 24497,
+      "total": 24510,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2020,
@@ -3501,7 +3501,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 11969,
+      "total": 12012,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2020,
@@ -3509,7 +3509,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 10057,
+      "total": 10066,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -3517,7 +3517,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7646,
+      "total": 7645,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2020,
@@ -3525,7 +3525,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4709,
+      "total": 4712,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2020,
@@ -3533,7 +3533,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1336,
+      "total": 1341,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2020,
@@ -3549,7 +3549,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 888,
+      "total": 889,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2020,
@@ -3557,7 +3557,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 832,
+      "total": 831,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2020,
@@ -3573,7 +3573,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 387,
+      "total": 388,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -3613,7 +3613,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 112,
+      "total": 113,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2020,
@@ -3637,7 +3637,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 91,
+      "total": 89,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -3645,7 +3645,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 76,
+      "total": 77,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2020,
@@ -3661,7 +3661,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 50,
+      "total": 51,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2020,
@@ -3703,18 +3703,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 12,
       "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
-      "year": 2020,
-      "month": 2,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 12,
-      "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2020,
       "month": 2,
       "demand_channel": "Digital"
+    },
+    {
+      "total": 12,
+      "app_name": "cnh",
+      "service": "Solicitar Primeira Habilitação - CNH",
+      "year": 2020,
+      "month": 2,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 10,
@@ -3733,7 +3733,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 6,
+      "total": 5,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -3741,7 +3741,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3,
+      "total": 4,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -3766,22 +3766,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 1,
-      "app_name": "veiculo",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2020,
-      "month": 2,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 1,
-      "app_name": "veiculo",
-      "service": "Emitir 1ª via da Carteira de Identidade Nacional (CIN)",
-      "year": 2020,
-      "month": 2,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 1,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2020,
@@ -3797,7 +3781,23 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 26982,
+      "total": 1,
+      "app_name": "veiculo",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2020,
+      "month": 2,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 1,
+      "app_name": "veiculo",
+      "service": "Emitir 1ª via da Carteira de Identidade Nacional (CIN)",
+      "year": 2020,
+      "month": 2,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 26989,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2020,
@@ -3805,7 +3805,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 11956,
+      "total": 11994,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2020,
@@ -3813,7 +3813,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8177,
+      "total": 8179,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2020,
@@ -3821,7 +3821,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8141,
+      "total": 8146,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -3829,7 +3829,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3655,
+      "total": 3658,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2020,
@@ -3837,7 +3837,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1270,
+      "total": 1277,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2020,
@@ -3845,7 +3845,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1019,
+      "total": 1026,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2020,
@@ -3861,7 +3861,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 790,
+      "total": 793,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2020,
@@ -3877,7 +3877,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 510,
+      "total": 511,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2020,
@@ -3901,7 +3901,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 226,
+      "total": 225,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -3917,7 +3917,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 89,
+      "total": 90,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -3989,7 +3989,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 14,
+      "total": 13,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2020,
@@ -4015,10 +4015,10 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 5,
       "app_name": "cnh",
-      "service": "Solicitar Certidão de Condutor",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2020,
       "month": 3,
-      "demand_channel": "Presencial"
+      "demand_channel": "Digital"
     },
     {
       "total": 5,
@@ -4031,10 +4031,10 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 5,
       "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Certidão de Condutor",
       "year": 2020,
       "month": 3,
-      "demand_channel": "Digital"
+      "demand_channel": "Presencial"
     },
     {
       "total": 4,
@@ -4070,14 +4070,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Certidão de Condutor",
-      "year": 2020,
-      "month": 3,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 1,
       "app_name": "veiculo",
       "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2020,
@@ -4085,7 +4077,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6383,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Certidão de Condutor",
+      "year": 2020,
+      "month": 3,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 6388,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2020,
@@ -4093,7 +4093,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2579,
+      "total": 2580,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2020,
@@ -4101,7 +4101,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2559,
+      "total": 2571,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2020,
@@ -4109,7 +4109,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1771,
+      "total": 1775,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -4117,7 +4117,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1669,
+      "total": 1671,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2020,
@@ -4141,7 +4141,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 476,
+      "total": 477,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2020,
@@ -4149,7 +4149,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 317,
+      "total": 318,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2020,
@@ -4157,7 +4157,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 232,
+      "total": 233,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -4173,7 +4173,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 112,
+      "total": 111,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -4262,19 +4262,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 4,
-      "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
-      "year": 2020,
-      "month": 4,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 4,
       "app_name": "veiculo",
       "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2020,
       "month": 4,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 4,
+      "app_name": "cnh",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "year": 2020,
+      "month": 4,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 2,
@@ -4287,21 +4287,21 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 2,
       "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2020,
-      "month": 4,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 1,
-      "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
       "month": 4,
       "demand_channel": "Não identificado"
     },
     {
-      "total": 10508,
+      "total": 2,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2020,
+      "month": 4,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 10541,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2020,
@@ -4309,7 +4309,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4994,
+      "total": 5002,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -4317,7 +4317,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4134,
+      "total": 4138,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2020,
@@ -4325,7 +4325,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2196,
+      "total": 2202,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2020,
@@ -4333,7 +4333,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1508,
+      "total": 1511,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2020,
@@ -4341,7 +4341,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1145,
+      "total": 1147,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2020,
@@ -4349,7 +4349,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1140,
+      "total": 1142,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2020,
@@ -4365,7 +4365,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 403,
+      "total": 404,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -4389,7 +4389,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 286,
+      "total": 287,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -4511,18 +4511,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
-      "year": 2020,
-      "month": 5,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 3,
-      "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2020,
       "month": 5,
       "demand_channel": "Não identificado"
+    },
+    {
+      "total": 3,
+      "app_name": "cnh",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "year": 2020,
+      "month": 5,
+      "demand_channel": "Presencial"
     },
     {
       "total": 2,
@@ -4541,7 +4541,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8422,
+      "total": 8459,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2020,
@@ -4557,7 +4557,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4399,
+      "total": 4401,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -4565,7 +4565,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3450,
+      "total": 3456,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2020,
@@ -4581,7 +4581,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1342,
+      "total": 1343,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2020,
@@ -4589,7 +4589,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 905,
+      "total": 907,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2020,
@@ -4597,7 +4597,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 829,
+      "total": 835,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2020,
@@ -4613,7 +4613,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 705,
+      "total": 706,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2020,
@@ -4621,7 +4621,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 401,
+      "total": 402,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2020,
@@ -4629,7 +4629,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 322,
+      "total": 324,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -4685,7 +4685,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 89,
+      "total": 90,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2020,
@@ -4767,18 +4767,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 6,
       "app_name": "cnh",
-      "service": "Solicitar Certidão de Condutor",
-      "year": 2020,
-      "month": 6,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 6,
-      "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2020,
       "month": 6,
       "demand_channel": "Não identificado"
+    },
+    {
+      "total": 6,
+      "app_name": "cnh",
+      "service": "Solicitar Certidão de Condutor",
+      "year": 2020,
+      "month": 6,
+      "demand_channel": "Presencial"
     },
     {
       "total": 5,
@@ -4829,7 +4829,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 5289,
+      "total": 5304,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2020,
@@ -4837,7 +4837,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2508,
+      "total": 2510,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2020,
@@ -4845,7 +4845,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1988,
+      "total": 1993,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2020,
@@ -4853,7 +4853,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1643,
+      "total": 1649,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -4869,7 +4869,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 868,
+      "total": 869,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2020,
@@ -4885,7 +4885,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 721,
+      "total": 724,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2020,
@@ -4893,7 +4893,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 590,
+      "total": 592,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2020,
@@ -4901,7 +4901,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 336,
+      "total": 337,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2020,
@@ -4917,7 +4917,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 270,
+      "total": 271,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -4973,20 +4973,20 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
+      "total": 43,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2020,
+      "month": 7,
+      "demand_channel": "Presencial"
+    },
+    {
       "total": 42,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2020,
       "month": 7,
       "demand_channel": "Não identificado"
-    },
-    {
-      "total": 42,
-      "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
-      "year": 2020,
-      "month": 7,
-      "demand_channel": "Presencial"
     },
     {
       "total": 37,
@@ -5031,18 +5031,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 6,
       "app_name": "cnh",
-      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
-      "year": 2020,
-      "month": 7,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 6,
-      "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2020,
       "month": 7,
       "demand_channel": "Não identificado"
+    },
+    {
+      "total": 6,
+      "app_name": "cnh",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "year": 2020,
+      "month": 7,
+      "demand_channel": "Presencial"
     },
     {
       "total": 4,
@@ -5055,7 +5055,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 4,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2020,
       "month": 7,
       "demand_channel": "Não identificado"
@@ -5063,7 +5063,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 4,
       "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
       "month": 7,
       "demand_channel": "Não identificado"
@@ -5085,7 +5085,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 12397,
+      "total": 12437,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2020,
@@ -5093,7 +5093,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7851,
+      "total": 7852,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -5101,7 +5101,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4795,
+      "total": 4802,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -5109,7 +5109,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4732,
+      "total": 4741,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2020,
@@ -5117,7 +5117,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2684,
+      "total": 2697,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2020,
@@ -5125,7 +5125,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1450,
+      "total": 1453,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2020,
@@ -5133,7 +5133,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1433,
+      "total": 1436,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2020,
@@ -5141,7 +5141,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1379,
+      "total": 1382,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2020,
@@ -5157,7 +5157,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 981,
+      "total": 983,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2020,
@@ -5205,7 +5205,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 217,
+      "total": 218,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2020,
@@ -5285,7 +5285,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 18,
+      "total": 19,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -5319,6 +5319,14 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 4,
       "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2020,
+      "month": 8,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 4,
+      "app_name": "cnh",
       "service": "Solicitar Certidão de Condutor",
       "year": 2020,
       "month": 8,
@@ -5331,14 +5339,6 @@ window.PAINEL_CIDADAO_DATA = {
       "year": 2020,
       "month": 8,
       "demand_channel": "Digital"
-    },
-    {
-      "total": 4,
-      "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2020,
-      "month": 8,
-      "demand_channel": "Não identificado"
     },
     {
       "total": 3,
@@ -5365,7 +5365,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 15457,
+      "total": 15507,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2020,
@@ -5381,7 +5381,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 6430,
+      "total": 6440,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -5389,7 +5389,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5322,
+      "total": 5323,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2020,
@@ -5397,7 +5397,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3122,
+      "total": 3130,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2020,
@@ -5405,7 +5405,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1738,
+      "total": 1746,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2020,
@@ -5413,7 +5413,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1556,
+      "total": 1563,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2020,
@@ -5437,7 +5437,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 911,
+      "total": 913,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2020,
@@ -5477,7 +5477,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 367,
+      "total": 369,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2020,
@@ -5501,7 +5501,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 190,
+      "total": 191,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2020,
@@ -5525,7 +5525,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 83,
+      "total": 84,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -5623,7 +5623,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2020,
       "month": 9,
       "demand_channel": "Não identificado"
@@ -5631,7 +5631,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2020,
       "month": 9,
       "demand_channel": "Não identificado"
@@ -5653,7 +5653,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 17318,
+      "total": 17366,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2020,
@@ -5661,7 +5661,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7129,
+      "total": 7130,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -5669,7 +5669,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 6109,
+      "total": 6118,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -5677,7 +5677,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4600,
+      "total": 4605,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2020,
@@ -5685,7 +5685,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3004,
+      "total": 3019,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2020,
@@ -5693,7 +5693,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1798,
+      "total": 1804,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2020,
@@ -5701,7 +5701,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1624,
+      "total": 1633,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2020,
@@ -5717,7 +5717,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1184,
+      "total": 1186,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2020,
@@ -5741,7 +5741,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 605,
+      "total": 604,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -5749,7 +5749,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 530,
+      "total": 532,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -5757,7 +5757,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 488,
+      "total": 490,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2020,
@@ -5765,7 +5765,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 387,
+      "total": 390,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2020,
@@ -5773,7 +5773,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 385,
+      "total": 389,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2020,
@@ -5781,7 +5781,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 368,
+      "total": 369,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -5798,19 +5798,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 104,
-      "app_name": "mt-saude",
-      "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2020,
-      "month": 10,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 104,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
       "month": 10,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 104,
+      "app_name": "mt-saude",
+      "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2020,
+      "month": 10,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 101,
@@ -5829,7 +5829,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 47,
+      "total": 48,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2020,
@@ -5911,14 +5911,6 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
-      "year": 2020,
-      "month": 10,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 1,
-      "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
       "month": 10,
@@ -5933,7 +5925,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 16849,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2020,
+      "month": 10,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 16904,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2020,
@@ -5941,7 +5941,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6901,
+      "total": 6905,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -5949,7 +5949,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6058,
+      "total": 6060,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -5957,7 +5957,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3598,
+      "total": 3604,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2020,
@@ -5965,7 +5965,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2936,
+      "total": 2940,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2020,
@@ -5973,7 +5973,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1887,
+      "total": 1901,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2020,
@@ -5981,7 +5981,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1706,
+      "total": 1712,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2020,
@@ -5989,7 +5989,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1218,
+      "total": 1223,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2020,
@@ -5997,7 +5997,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1147,
+      "total": 1148,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2020,
@@ -6005,7 +6005,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1126,
+      "total": 1128,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2020,
@@ -6053,7 +6053,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 352,
+      "total": 355,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2020,
@@ -6077,7 +6077,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 138,
+      "total": 139,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -6189,7 +6189,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 19584,
+      "total": 19658,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2020,
@@ -6197,7 +6197,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4343,
+      "total": 4352,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2020,
@@ -6205,7 +6205,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3789,
+      "total": 3805,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2020,
@@ -6221,7 +6221,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2938,
+      "total": 2942,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2020,
@@ -6229,7 +6229,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2592,
+      "total": 2606,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2020,
@@ -6237,7 +6237,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1736,
+      "total": 1739,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2020,
@@ -6245,7 +6245,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1009,
+      "total": 1010,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2020,
@@ -6293,7 +6293,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 415,
+      "total": 417,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2020,
@@ -6301,7 +6301,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 408,
+      "total": 409,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2020,
@@ -6453,7 +6453,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 16216,
+      "total": 16272,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2021,
@@ -6461,7 +6461,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6482,
+      "total": 6489,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -6469,7 +6469,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5042,
+      "total": 5057,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -6477,7 +6477,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4790,
+      "total": 4796,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2021,
@@ -6493,7 +6493,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2627,
+      "total": 2641,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2021,
@@ -6501,7 +6501,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1398,
+      "total": 1403,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2021,
@@ -6517,7 +6517,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 928,
+      "total": 930,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2021,
@@ -6525,7 +6525,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 901,
+      "total": 902,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2021,
@@ -6558,19 +6558,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 370,
-      "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
-      "year": 2021,
-      "month": 1,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 369,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2021,
       "month": 1,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 370,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2021,
+      "month": 1,
+      "demand_channel": "Digital"
     },
     {
       "total": 343,
@@ -6597,7 +6597,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 260,
+      "total": 259,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -6605,7 +6605,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 250,
+      "total": 251,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2021,
@@ -6663,18 +6663,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 12,
       "app_name": "cnh",
-      "service": "Solicitar Certidão de Condutor",
-      "year": 2021,
-      "month": 1,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 12,
-      "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
       "month": 1,
       "demand_channel": "Não identificado"
+    },
+    {
+      "total": 12,
+      "app_name": "cnh",
+      "service": "Solicitar Certidão de Condutor",
+      "year": 2021,
+      "month": 1,
+      "demand_channel": "Presencial"
     },
     {
       "total": 7,
@@ -6733,7 +6733,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 16497,
+      "total": 16557,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2021,
@@ -6741,7 +6741,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8275,
+      "total": 8295,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -6749,7 +6749,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5876,
+      "total": 5882,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -6757,7 +6757,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5164,
+      "total": 5165,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -6765,7 +6765,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3899,
+      "total": 3911,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2021,
@@ -6773,7 +6773,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2444,
+      "total": 2450,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2021,
@@ -6781,7 +6781,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1465,
+      "total": 1469,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2021,
@@ -6789,7 +6789,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1269,
+      "total": 1271,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2021,
@@ -6797,7 +6797,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 812,
+      "total": 813,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2021,
@@ -6805,7 +6805,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 691,
+      "total": 696,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2021,
@@ -6813,7 +6813,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 672,
+      "total": 673,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -6821,7 +6821,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 655,
+      "total": 656,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2021,
@@ -6853,7 +6853,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 344,
+      "total": 347,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2021,
@@ -6877,7 +6877,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 291,
+      "total": 293,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -6909,7 +6909,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 87,
+      "total": 88,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -6942,16 +6942,16 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 21,
-      "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "app_name": "divida-ativa",
+      "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2021,
       "month": 2,
       "demand_channel": "Não identificado"
     },
     {
       "total": 21,
-      "app_name": "divida-ativa",
-      "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
       "month": 2,
       "demand_channel": "Não identificado"
@@ -6975,18 +6975,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 11,
       "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
-      "year": 2021,
-      "month": 2,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 11,
-      "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2021,
       "month": 2,
       "demand_channel": "Digital"
+    },
+    {
+      "total": 11,
+      "app_name": "cnh",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "year": 2021,
+      "month": 2,
+      "demand_channel": "Presencial"
     },
     {
       "total": 9,
@@ -7010,7 +7010,7 @@ window.PAINEL_CIDADAO_DATA = {
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
       "month": 2,
-      "demand_channel": "Não identificado"
+      "demand_channel": "Digital"
     },
     {
       "total": 1,
@@ -7018,10 +7018,10 @@ window.PAINEL_CIDADAO_DATA = {
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
       "month": 2,
-      "demand_channel": "Digital"
+      "demand_channel": "Não identificado"
     },
     {
-      "total": 15062,
+      "total": 15111,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2021,
@@ -7029,7 +7029,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 9650,
+      "total": 9682,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -7045,7 +7045,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3614,
+      "total": 3619,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -7053,7 +7053,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2929,
+      "total": 2934,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2021,
@@ -7061,7 +7061,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2452,
+      "total": 2462,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2021,
@@ -7069,7 +7069,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1653,
+      "total": 1654,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2021,
@@ -7077,7 +7077,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1281,
+      "total": 1282,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2021,
@@ -7085,7 +7085,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1269,
+      "total": 1272,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2021,
@@ -7109,7 +7109,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 523,
+      "total": 526,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2021,
@@ -7133,7 +7133,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 416,
+      "total": 421,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -7141,7 +7141,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 350,
+      "total": 351,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2021,
@@ -7157,7 +7157,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 265,
+      "total": 266,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2021,
@@ -7165,7 +7165,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 254,
+      "total": 255,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -7173,7 +7173,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 248,
+      "total": 250,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2021,
@@ -7197,7 +7197,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 86,
+      "total": 87,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -7230,19 +7230,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 19,
-      "app_name": "veiculo",
-      "service": "Solicitar Transferência de Registro de Município do Veículo",
-      "year": 2021,
-      "month": 3,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 19,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
       "month": 3,
       "demand_channel": "Não identificado"
+    },
+    {
+      "total": 19,
+      "app_name": "veiculo",
+      "service": "Solicitar Transferência de Registro de Município do Veículo",
+      "year": 2021,
+      "month": 3,
+      "demand_channel": "Presencial"
     },
     {
       "total": 9,
@@ -7279,7 +7279,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2021,
       "month": 3,
       "demand_channel": "Não identificado"
@@ -7287,7 +7287,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
       "month": 3,
       "demand_channel": "Não identificado"
@@ -7301,7 +7301,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7738,
+      "total": 7763,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -7309,7 +7309,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7620,
+      "total": 7651,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2021,
@@ -7317,7 +7317,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4998,
+      "total": 5000,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -7325,7 +7325,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2433,
+      "total": 2435,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2021,
@@ -7333,7 +7333,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2097,
+      "total": 2104,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2021,
@@ -7341,7 +7341,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1820,
+      "total": 1824,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -7349,7 +7349,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 870,
+      "total": 873,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2021,
@@ -7357,7 +7357,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 838,
+      "total": 841,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2021,
@@ -7405,7 +7405,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 284,
+      "total": 285,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -7413,7 +7413,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 224,
+      "total": 226,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2021,
@@ -7461,7 +7461,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 107,
+      "total": 108,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2021,
@@ -7551,26 +7551,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 2,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2021,
-      "month": 4,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 2,
-      "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2021,
       "month": 4,
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1,
+      "total": 2,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
       "month": 4,
-      "demand_channel": "Não identificado"
+      "demand_channel": "Digital"
     },
     {
       "total": 1,
@@ -7581,7 +7573,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 16978,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2021,
+      "month": 4,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 17029,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2021,
@@ -7589,7 +7589,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 12530,
+      "total": 12561,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -7605,7 +7605,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 5941,
+      "total": 5950,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -7613,7 +7613,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4154,
+      "total": 4160,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2021,
@@ -7621,7 +7621,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 3527,
+      "total": 3533,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2021,
@@ -7629,7 +7629,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3103,
+      "total": 3112,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2021,
@@ -7637,7 +7637,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1670,
+      "total": 1676,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2021,
@@ -7645,7 +7645,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1413,
+      "total": 1421,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2021,
@@ -7669,7 +7669,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 426,
+      "total": 431,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -7677,7 +7677,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 412,
+      "total": 413,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2021,
@@ -7685,7 +7685,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 380,
+      "total": 381,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2021,
@@ -7709,7 +7709,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 310,
+      "total": 311,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2021,
@@ -7725,7 +7725,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 277,
+      "total": 279,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2021,
@@ -7741,7 +7741,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 126,
+      "total": 128,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2021,
@@ -7831,18 +7831,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 7,
       "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
-      "year": 2021,
-      "month": 5,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 7,
-      "app_name": "cnh",
       "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2021,
       "month": 5,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 7,
+      "app_name": "cnh",
+      "service": "Solicitar Primeira Habilitação - CNH",
+      "year": 2021,
+      "month": 5,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 4,
@@ -7877,7 +7877,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 19661,
+      "total": 19719,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2021,
@@ -7885,7 +7885,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 14519,
+      "total": 14570,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -7893,7 +7893,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7642,
+      "total": 7655,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -7909,7 +7909,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3628,
+      "total": 3635,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2021,
@@ -7917,7 +7917,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3043,
+      "total": 3049,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2021,
@@ -7925,7 +7925,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 2929,
+      "total": 2938,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2021,
@@ -7933,7 +7933,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1861,
+      "total": 1869,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2021,
@@ -7941,7 +7941,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1525,
+      "total": 1531,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2021,
@@ -7949,12 +7949,20 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 604,
+      "total": 607,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
       "month": 6,
       "demand_channel": "Digital"
+    },
+    {
+      "total": 493,
+      "app_name": "divida-ativa",
+      "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
+      "year": 2021,
+      "month": 6,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 490,
@@ -7963,14 +7971,6 @@ window.PAINEL_CIDADAO_DATA = {
       "year": 2021,
       "month": 6,
       "demand_channel": "Digital"
-    },
-    {
-      "total": 483,
-      "app_name": "divida-ativa",
-      "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
-      "year": 2021,
-      "month": 6,
-      "demand_channel": "Não identificado"
     },
     {
       "total": 421,
@@ -7989,7 +7989,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 403,
+      "total": 404,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2021,
@@ -7997,7 +7997,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 392,
+      "total": 393,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2021,
@@ -8165,7 +8165,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 19973,
+      "total": 20045,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2021,
@@ -8173,7 +8173,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 15859,
+      "total": 15916,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -8181,7 +8181,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 9078,
+      "total": 9091,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -8189,7 +8189,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4294,
+      "total": 4295,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -8197,7 +8197,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3743,
+      "total": 3744,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2021,
@@ -8205,7 +8205,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3083,
+      "total": 3093,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2021,
@@ -8213,7 +8213,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1893,
+      "total": 1903,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2021,
@@ -8221,7 +8221,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1466,
+      "total": 1470,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2021,
@@ -8261,7 +8261,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 383,
+      "total": 387,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2021,
@@ -8269,7 +8269,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 373,
+      "total": 374,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2021,
@@ -8301,7 +8301,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 249,
+      "total": 250,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -8349,7 +8349,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 46,
+      "total": 47,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2021,
@@ -8453,7 +8453,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 18763,
+      "total": 18838,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2021,
@@ -8461,7 +8461,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 16529,
+      "total": 16582,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -8469,7 +8469,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 9238,
+      "total": 9250,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -8485,7 +8485,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3731,
+      "total": 3737,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2021,
@@ -8493,7 +8493,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2895,
+      "total": 2902,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2021,
@@ -8501,7 +8501,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1856,
+      "total": 1870,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2021,
@@ -8509,7 +8509,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1491,
+      "total": 1496,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2021,
@@ -8517,7 +8517,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 790,
+      "total": 797,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -8543,7 +8543,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 403,
       "app_name": "veiculo",
-      "service": "Solicitar Inclusão ou Baixa de Gravame",
+      "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2021,
       "month": 8,
       "demand_channel": "Presencial"
@@ -8551,7 +8551,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 403,
       "app_name": "veiculo",
-      "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
+      "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2021,
       "month": 8,
       "demand_channel": "Presencial"
@@ -8565,7 +8565,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 346,
+      "total": 347,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -8581,7 +8581,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 248,
+      "total": 249,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2021,
@@ -8605,7 +8605,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 166,
+      "total": 167,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2021,
@@ -8735,29 +8735,29 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
-      "year": 2021,
-      "month": 8,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 1,
-      "app_name": "cnh",
-      "service": "Participar de Cursos de Capacitação e Eventos",
-      "year": 2021,
-      "month": 8,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 1,
-      "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2021,
       "month": 8,
       "demand_channel": "Presencial"
     },
     {
-      "total": 17598,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Participar de Cursos de Capacitação e Eventos",
+      "year": 2021,
+      "month": 8,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2021,
+      "month": 8,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 17649,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2021,
@@ -8765,7 +8765,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 16231,
+      "total": 16286,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -8773,7 +8773,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7529,
+      "total": 7541,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -8781,7 +8781,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5896,
+      "total": 5898,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -8789,7 +8789,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3235,
+      "total": 3243,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2021,
@@ -8797,7 +8797,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2702,
+      "total": 2712,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2021,
@@ -8805,7 +8805,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1750,
+      "total": 1757,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2021,
@@ -8813,7 +8813,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1342,
+      "total": 1346,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2021,
@@ -8821,7 +8821,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 817,
+      "total": 818,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -8853,7 +8853,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 350,
+      "total": 351,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -8861,7 +8861,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 348,
+      "total": 350,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -8893,7 +8893,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 177,
+      "total": 178,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2021,
@@ -8941,7 +8941,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 89,
+      "total": 90,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2021,
@@ -9007,7 +9007,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 5,
       "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2021,
       "month": 9,
       "demand_channel": "Não identificado"
@@ -9015,7 +9015,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 5,
       "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2021,
       "month": 9,
       "demand_channel": "Não identificado"
@@ -9047,21 +9047,21 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
-      "year": 2021,
-      "month": 9,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 1,
-      "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2021,
       "month": 9,
       "demand_channel": "Presencial"
     },
     {
-      "total": 16441,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2021,
+      "month": 9,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 16493,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -9069,7 +9069,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 16055,
+      "total": 16107,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2021,
@@ -9077,7 +9077,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7282,
+      "total": 7297,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -9085,7 +9085,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6263,
+      "total": 6265,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -9093,7 +9093,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2971,
+      "total": 2977,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2021,
@@ -9101,7 +9101,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2625,
+      "total": 2631,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2021,
@@ -9109,7 +9109,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1614,
+      "total": 1623,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2021,
@@ -9117,7 +9117,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1218,
+      "total": 1220,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2021,
@@ -9141,7 +9141,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 349,
+      "total": 350,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2021,
@@ -9149,7 +9149,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 344,
+      "total": 346,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2021,
@@ -9165,7 +9165,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 292,
+      "total": 294,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -9237,7 +9237,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 90,
+      "total": 92,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2021,
@@ -9350,14 +9350,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 1,
-      "app_name": "veiculo",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2021,
-      "month": 10,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 1,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -9365,7 +9357,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 16206,
+      "total": 1,
+      "app_name": "veiculo",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2021,
+      "month": 10,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 16245,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -9373,7 +9373,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 15520,
+      "total": 15569,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2021,
@@ -9381,7 +9381,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8524,
+      "total": 8542,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -9389,7 +9389,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6177,
+      "total": 6178,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -9397,7 +9397,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2590,
+      "total": 2591,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2021,
@@ -9405,7 +9405,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2460,
+      "total": 2468,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2021,
@@ -9413,7 +9413,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1653,
+      "total": 1660,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2021,
@@ -9421,7 +9421,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1248,
+      "total": 1257,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2021,
@@ -9437,7 +9437,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 475,
+      "total": 476,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2021,
@@ -9445,7 +9445,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 390,
+      "total": 392,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2021,
@@ -9469,7 +9469,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 328,
+      "total": 329,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -9477,7 +9477,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 315,
+      "total": 317,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2021,
@@ -9501,7 +9501,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 206,
+      "total": 205,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -9509,7 +9509,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 203,
+      "total": 204,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -9525,7 +9525,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 101,
+      "total": 102,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2021,
@@ -9541,7 +9541,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 91,
+      "total": 92,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -9631,21 +9631,21 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Participar de Cursos de Capacitação e Eventos",
-      "year": 2021,
-      "month": 11,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 1,
-      "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2021,
       "month": 11,
       "demand_channel": "Não identificado"
     },
     {
-      "total": 17868,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Participar de Cursos de Capacitação e Eventos",
+      "year": 2021,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 17913,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2021,
@@ -9653,7 +9653,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 16816,
+      "total": 16879,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -9661,7 +9661,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7812,
+      "total": 7821,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -9677,7 +9677,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3297,
+      "total": 3308,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2021,
@@ -9685,7 +9685,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2152,
+      "total": 2159,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2021,
@@ -9693,7 +9693,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2135,
+      "total": 2140,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2021,
@@ -9701,7 +9701,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1236,
+      "total": 1238,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2021,
@@ -9709,7 +9709,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1054,
+      "total": 1056,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2021,
@@ -9733,7 +9733,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 433,
+      "total": 437,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2021,
@@ -9741,7 +9741,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 427,
+      "total": 428,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2021,
@@ -9765,7 +9765,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 280,
+      "total": 281,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2021,
@@ -9805,7 +9805,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 115,
+      "total": 118,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2021,
@@ -9903,6 +9903,14 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 4,
       "app_name": "cnh",
+      "service": "Participar de Cursos de Capacitação e Eventos",
+      "year": 2021,
+      "month": 12,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 4,
+      "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2021,
       "month": 12,
@@ -9912,14 +9920,6 @@ window.PAINEL_CIDADAO_DATA = {
       "total": 4,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2021,
-      "month": 12,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 4,
-      "app_name": "cnh",
-      "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2021,
       "month": 12,
       "demand_channel": "Não identificado"
@@ -9949,7 +9949,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 16136,
+      "total": 16190,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -9957,7 +9957,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 14826,
+      "total": 14864,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2022,
@@ -9965,7 +9965,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8608,
+      "total": 8612,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -9973,7 +9973,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7524,
+      "total": 7525,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -9981,7 +9981,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4148,
+      "total": 4160,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2022,
@@ -9989,7 +9989,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2133,
+      "total": 2137,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2022,
@@ -9997,7 +9997,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1117,
+      "total": 1125,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2022,
@@ -10005,7 +10005,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 963,
+      "total": 967,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -10013,7 +10013,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 826,
+      "total": 832,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2022,
@@ -10021,7 +10021,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 816,
+      "total": 818,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2022,
@@ -10037,7 +10037,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 507,
+      "total": 508,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2022,
@@ -10053,7 +10053,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 428,
+      "total": 430,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -10061,7 +10061,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 404,
+      "total": 405,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2022,
@@ -10077,7 +10077,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 289,
+      "total": 290,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -10101,7 +10101,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 156,
+      "total": 157,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -10125,7 +10125,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 84,
+      "total": 89,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2022,
@@ -10231,21 +10231,21 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 2,
       "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
-      "year": 2022,
-      "month": 1,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 2,
-      "app_name": "cnh",
       "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2022,
       "month": 1,
       "demand_channel": "Não identificado"
     },
     {
-      "total": 16209,
+      "total": 2,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2022,
+      "month": 1,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 16247,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -10253,7 +10253,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 14601,
+      "total": 14649,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2022,
@@ -10261,7 +10261,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6746,
+      "total": 6748,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -10269,7 +10269,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 6627,
+      "total": 6635,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -10277,7 +10277,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3484,
+      "total": 3488,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2022,
@@ -10285,7 +10285,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2162,
+      "total": 2173,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2022,
@@ -10293,7 +10293,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1159,
+      "total": 1167,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2022,
@@ -10301,7 +10301,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1070,
+      "total": 1072,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2022,
@@ -10309,7 +10309,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1027,
+      "total": 1028,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -10365,7 +10365,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 336,
+      "total": 338,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -10405,7 +10405,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 108,
+      "total": 109,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2022,
@@ -10429,7 +10429,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 57,
+      "total": 58,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2022,
@@ -10522,7 +10522,7 @@ window.PAINEL_CIDADAO_DATA = {
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
       "month": 2,
-      "demand_channel": "Digital"
+      "demand_channel": "Não identificado"
     },
     {
       "total": 3,
@@ -10530,7 +10530,7 @@ window.PAINEL_CIDADAO_DATA = {
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
       "month": 2,
-      "demand_channel": "Não identificado"
+      "demand_channel": "Digital"
     },
     {
       "total": 1,
@@ -10541,7 +10541,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 20447,
+      "total": 20501,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -10549,7 +10549,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 18126,
+      "total": 18186,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2022,
@@ -10557,7 +10557,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 9633,
+      "total": 9642,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -10573,7 +10573,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3915,
+      "total": 3922,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2022,
@@ -10581,7 +10581,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2871,
+      "total": 2876,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2022,
@@ -10589,7 +10589,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1538,
+      "total": 1544,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2022,
@@ -10597,7 +10597,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1395,
+      "total": 1403,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2022,
@@ -10613,7 +10613,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1285,
+      "total": 1289,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -10637,7 +10637,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 514,
+      "total": 517,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2022,
@@ -10645,7 +10645,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 510,
+      "total": 511,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -10653,7 +10653,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 497,
+      "total": 499,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2022,
@@ -10693,7 +10693,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 165,
+      "total": 166,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -10709,7 +10709,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 130,
+      "total": 133,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2022,
@@ -10725,7 +10725,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 100,
+      "total": 101,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2022,
@@ -10766,19 +10766,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 37,
-      "app_name": "mt-saude",
-      "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2022,
-      "month": 3,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 37,
       "app_name": "cnh",
       "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2022,
       "month": 3,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 37,
+      "app_name": "mt-saude",
+      "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2022,
+      "month": 3,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 21,
@@ -10839,7 +10839,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
       "month": 3,
       "demand_channel": "Digital"
@@ -10847,13 +10847,13 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2022,
       "month": 3,
       "demand_channel": "Digital"
     },
     {
-      "total": 18008,
+      "total": 18048,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -10861,7 +10861,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 15982,
+      "total": 16023,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2022,
@@ -10869,7 +10869,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7307,
+      "total": 7318,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -10885,7 +10885,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3397,
+      "total": 3399,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2022,
@@ -10893,7 +10893,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2619,
+      "total": 2627,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2022,
@@ -10901,7 +10901,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1391,
+      "total": 1396,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2022,
@@ -10909,7 +10909,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1145,
+      "total": 1151,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -10917,7 +10917,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1127,
+      "total": 1128,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2022,
@@ -10925,7 +10925,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 634,
+      "total": 635,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2022,
@@ -10933,7 +10933,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 512,
+      "total": 513,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2022,
@@ -10957,7 +10957,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 431,
+      "total": 432,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -10989,7 +10989,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 295,
+      "total": 296,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -11005,7 +11005,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 148,
+      "total": 151,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2022,
@@ -11037,7 +11037,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 93,
+      "total": 94,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2022,
@@ -11122,7 +11122,7 @@ window.PAINEL_CIDADAO_DATA = {
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
       "month": 4,
-      "demand_channel": "Digital"
+      "demand_channel": "Não identificado"
     },
     {
       "total": 5,
@@ -11130,7 +11130,7 @@ window.PAINEL_CIDADAO_DATA = {
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
       "month": 4,
-      "demand_channel": "Não identificado"
+      "demand_channel": "Digital"
     },
     {
       "total": 4,
@@ -11149,7 +11149,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 20778,
+      "total": 20835,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -11157,7 +11157,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 18482,
+      "total": 18534,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2022,
@@ -11165,7 +11165,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 9408,
+      "total": 9425,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -11181,7 +11181,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3744,
+      "total": 3754,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2022,
@@ -11189,7 +11189,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3224,
+      "total": 3229,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2022,
@@ -11197,7 +11197,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1660,
+      "total": 1670,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2022,
@@ -11205,7 +11205,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1457,
+      "total": 1459,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -11213,7 +11213,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1261,
+      "total": 1263,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2022,
@@ -11221,7 +11221,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 541,
+      "total": 544,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2022,
@@ -11229,7 +11229,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 485,
+      "total": 487,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2022,
@@ -11237,7 +11237,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 458,
+      "total": 460,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -11245,7 +11245,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 457,
+      "total": 458,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2022,
@@ -11277,7 +11277,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 332,
+      "total": 333,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -11309,7 +11309,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 140,
+      "total": 141,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2022,
@@ -11327,7 +11327,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 103,
       "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2022,
       "month": 5,
       "demand_channel": "Presencial"
@@ -11335,7 +11335,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 103,
       "app_name": "cnh",
-      "service": "Participar de Cursos de Capacitação e Eventos",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
       "month": 5,
       "demand_channel": "Presencial"
@@ -11357,7 +11357,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 46,
+      "total": 47,
       "app_name": "cnh",
       "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2022,
@@ -11365,7 +11365,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 36,
+      "total": 37,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2022,
@@ -11383,7 +11383,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 15,
       "app_name": "cnh",
-      "service": "Solicitar Certidão de Condutor",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2022,
       "month": 5,
       "demand_channel": "Presencial"
@@ -11391,7 +11391,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 15,
       "app_name": "cnh",
-      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "service": "Solicitar Certidão de Condutor",
       "year": 2022,
       "month": 5,
       "demand_channel": "Presencial"
@@ -11453,7 +11453,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 19161,
+      "total": 19220,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -11461,7 +11461,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 17212,
+      "total": 17267,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2022,
@@ -11469,7 +11469,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7959,
+      "total": 7968,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -11485,7 +11485,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3725,
+      "total": 3730,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2022,
@@ -11493,7 +11493,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2841,
+      "total": 2850,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2022,
@@ -11501,7 +11501,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1662,
+      "total": 1667,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2022,
@@ -11509,7 +11509,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1362,
+      "total": 1369,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -11517,7 +11517,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1151,
+      "total": 1153,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2022,
@@ -11525,7 +11525,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 649,
+      "total": 651,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2022,
@@ -11557,7 +11557,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 382,
+      "total": 383,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2022,
@@ -11573,7 +11573,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 310,
+      "total": 311,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -11597,7 +11597,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 173,
+      "total": 174,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -11637,7 +11637,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 110,
+      "total": 111,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2022,
@@ -11749,7 +11749,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 19490,
+      "total": 19540,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -11757,7 +11757,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 16885,
+      "total": 16930,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2022,
@@ -11765,7 +11765,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8946,
+      "total": 8956,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -11773,7 +11773,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6450,
+      "total": 6451,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -11789,7 +11789,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2869,
+      "total": 2881,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2022,
@@ -11797,7 +11797,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1517,
+      "total": 1523,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2022,
@@ -11805,7 +11805,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1328,
+      "total": 1331,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -11813,7 +11813,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1142,
+      "total": 1143,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2022,
@@ -11821,7 +11821,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 538,
+      "total": 540,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2022,
@@ -11829,7 +11829,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 458,
+      "total": 460,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -11846,14 +11846,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 404,
-      "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
-      "year": 2022,
-      "month": 7,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 402,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2022,
@@ -11861,7 +11853,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 339,
+      "total": 404,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2022,
+      "month": 7,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 340,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -11885,7 +11885,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 242,
+      "total": 243,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2022,
@@ -11893,7 +11893,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 195,
+      "total": 196,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2022,
@@ -11941,7 +11941,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 68,
+      "total": 72,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2022,
@@ -12046,14 +12046,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
-      "year": 2022,
-      "month": 7,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 1,
       "app_name": "veiculo",
       "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2022,
@@ -12061,7 +12053,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 21890,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "year": 2022,
+      "month": 7,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 21947,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -12069,7 +12069,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 18334,
+      "total": 18394,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2022,
@@ -12077,7 +12077,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8887,
+      "total": 8905,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -12085,7 +12085,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5816,
+      "total": 5818,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -12093,7 +12093,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3764,
+      "total": 3771,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2022,
@@ -12101,7 +12101,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3142,
+      "total": 3151,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2022,
@@ -12109,7 +12109,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1740,
+      "total": 1750,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2022,
@@ -12117,7 +12117,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1465,
+      "total": 1470,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -12125,7 +12125,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1252,
+      "total": 1257,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2022,
@@ -12157,7 +12157,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 492,
+      "total": 494,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -12165,7 +12165,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 487,
+      "total": 490,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2022,
@@ -12173,7 +12173,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 421,
+      "total": 424,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2022,
@@ -12189,7 +12189,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 264,
+      "total": 265,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2022,
@@ -12239,18 +12239,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 136,
       "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
-      "year": 2022,
-      "month": 8,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 136,
-      "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2022,
       "month": 8,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 136,
+      "app_name": "cnh",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "year": 2022,
+      "month": 8,
+      "demand_channel": "Digital"
     },
     {
       "total": 111,
@@ -12349,7 +12349,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 19533,
+      "total": 19584,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -12357,7 +12357,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 16569,
+      "total": 16624,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2022,
@@ -12365,7 +12365,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7699,
+      "total": 7711,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -12381,7 +12381,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3182,
+      "total": 3190,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2022,
@@ -12389,7 +12389,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3149,
+      "total": 3159,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2022,
@@ -12397,7 +12397,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1606,
+      "total": 1616,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2022,
@@ -12405,7 +12405,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1471,
+      "total": 1472,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2022,
@@ -12413,7 +12413,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1469,
+      "total": 1470,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -12429,7 +12429,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1022,
+      "total": 1025,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2022,
@@ -12437,7 +12437,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 898,
+      "total": 899,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2022,
@@ -12445,7 +12445,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 470,
+      "total": 472,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2022,
@@ -12469,7 +12469,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 417,
+      "total": 418,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -12477,7 +12477,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 413,
+      "total": 414,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2022,
@@ -12485,7 +12485,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 363,
+      "total": 365,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2022,
@@ -12501,7 +12501,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 195,
+      "total": 199,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2022,
@@ -12541,7 +12541,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 66,
+      "total": 67,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -12622,22 +12622,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 1,
-      "app_name": "veiculo",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2022,
-      "month": 9,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2022,
-      "month": 9,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 1,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -12653,7 +12637,23 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 18603,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2022,
+      "month": 9,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 1,
+      "app_name": "veiculo",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2022,
+      "month": 9,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 18639,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -12661,7 +12661,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 15516,
+      "total": 15559,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2022,
@@ -12669,7 +12669,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7811,
+      "total": 7823,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -12677,7 +12677,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6099,
+      "total": 6103,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2022,
@@ -12685,7 +12685,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 5096,
+      "total": 5097,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -12693,7 +12693,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2932,
+      "total": 2942,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2022,
@@ -12701,7 +12701,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2925,
+      "total": 2935,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2022,
@@ -12709,7 +12709,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2016,
+      "total": 2021,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2022,
@@ -12717,7 +12717,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1484,
+      "total": 1489,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -12725,7 +12725,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1450,
+      "total": 1459,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2022,
@@ -12741,7 +12741,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1021,
+      "total": 1024,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2022,
@@ -12749,7 +12749,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 540,
+      "total": 542,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2022,
@@ -12765,7 +12765,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 434,
+      "total": 435,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2022,
@@ -12781,7 +12781,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 380,
+      "total": 383,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -12797,7 +12797,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 330,
+      "total": 332,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2022,
@@ -12805,7 +12805,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 180,
+      "total": 181,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -12821,7 +12821,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 109,
+      "total": 111,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2022,
@@ -12910,19 +12910,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 4,
-      "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2022,
-      "month": 10,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 4,
       "app_name": "veiculo",
       "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2022,
       "month": 10,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 4,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2022,
+      "month": 10,
+      "demand_channel": "Digital"
     },
     {
       "total": 3,
@@ -12941,7 +12941,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 18200,
+      "total": 18261,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -12949,7 +12949,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 14246,
+      "total": 14304,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2022,
@@ -12957,7 +12957,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8357,
+      "total": 8366,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -12965,7 +12965,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5458,
+      "total": 5459,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -12973,7 +12973,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2959,
+      "total": 2964,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2022,
@@ -12981,7 +12981,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2581,
+      "total": 2586,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2022,
@@ -12989,7 +12989,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2491,
+      "total": 2498,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2022,
@@ -13005,7 +13005,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1387,
+      "total": 1391,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -13013,7 +13013,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1294,
+      "total": 1298,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2022,
@@ -13021,7 +13021,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 899,
+      "total": 904,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2022,
@@ -13029,7 +13029,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 478,
+      "total": 479,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2022,
@@ -13069,7 +13069,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 232,
+      "total": 234,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2022,
@@ -13110,19 +13110,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 71,
-      "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
-      "year": 2022,
-      "month": 11,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 71,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2022,
       "month": 11,
       "demand_channel": "Não identificado"
+    },
+    {
+      "total": 71,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2022,
+      "month": 11,
+      "demand_channel": "Presencial"
     },
     {
       "total": 68,
@@ -13158,16 +13158,16 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 23,
-      "app_name": "cnh",
-      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "app_name": "veiculo",
+      "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2022,
       "month": 11,
       "demand_channel": "Presencial"
     },
     {
       "total": 23,
-      "app_name": "veiculo",
-      "service": "Solicitar Transferência de Registro de Município do Veículo",
+      "app_name": "cnh",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2022,
       "month": 11,
       "demand_channel": "Presencial"
@@ -13207,14 +13207,6 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2022,
-      "month": 11,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 1,
-      "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2022,
       "month": 11,
@@ -13229,7 +13221,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 19011,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2022,
+      "month": 11,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 19061,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -13237,7 +13237,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 16144,
+      "total": 16190,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2022,
@@ -13245,7 +13245,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7543,
+      "total": 7555,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -13261,7 +13261,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3498,
+      "total": 3509,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2022,
@@ -13269,7 +13269,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2650,
+      "total": 2653,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2022,
@@ -13277,7 +13277,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2394,
+      "total": 2400,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2022,
@@ -13293,7 +13293,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1837,
+      "total": 1842,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2022,
@@ -13301,7 +13301,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1478,
+      "total": 1483,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2022,
@@ -13309,7 +13309,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 928,
+      "total": 932,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2022,
@@ -13325,7 +13325,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 474,
+      "total": 475,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2022,
@@ -13333,7 +13333,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 335,
+      "total": 336,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2022,
@@ -13381,7 +13381,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 126,
+      "total": 129,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2022,
@@ -13511,7 +13511,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Participar de Cursos de Capacitação e Eventos",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2022,
       "month": 12,
       "demand_channel": "Digital"
@@ -13519,13 +13519,13 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2022,
       "month": 12,
       "demand_channel": "Digital"
     },
     {
-      "total": 21132,
+      "total": 21185,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -13533,7 +13533,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 16232,
+      "total": 16278,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2023,
@@ -13541,7 +13541,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 10720,
+      "total": 10743,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -13557,7 +13557,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 7284,
+      "total": 7285,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2023,
@@ -13565,7 +13565,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 4760,
+      "total": 4772,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2023,
@@ -13573,7 +13573,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2764,
+      "total": 2768,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2023,
@@ -13581,7 +13581,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1760,
+      "total": 1761,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
@@ -13589,7 +13589,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1667,
+      "total": 1671,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -13605,7 +13605,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1023,
+      "total": 1025,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2023,
@@ -13613,7 +13613,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 865,
+      "total": 868,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2023,
@@ -13629,7 +13629,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 531,
+      "total": 532,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -13653,7 +13653,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 443,
+      "total": 444,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2023,
@@ -13661,7 +13661,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 376,
+      "total": 377,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2023,
@@ -13669,7 +13669,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 326,
+      "total": 331,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2023,
@@ -13813,7 +13813,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 18763,
+      "total": 18821,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -13821,7 +13821,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 14532,
+      "total": 14587,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2023,
@@ -13829,7 +13829,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7380,
+      "total": 7397,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -13845,7 +13845,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3192,
+      "total": 3203,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2023,
@@ -13853,7 +13853,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2874,
+      "total": 2882,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2023,
@@ -13869,7 +13869,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1495,
+      "total": 1500,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -13877,7 +13877,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1214,
+      "total": 1216,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
@@ -13893,7 +13893,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1039,
+      "total": 1044,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2023,
@@ -13901,7 +13901,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 931,
+      "total": 932,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2023,
@@ -13941,7 +13941,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 333,
+      "total": 334,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2023,
@@ -13957,7 +13957,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 158,
+      "total": 159,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -13975,7 +13975,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 85,
       "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2023,
       "month": 2,
       "demand_channel": "Presencial"
@@ -13983,7 +13983,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 85,
       "app_name": "cnh",
-      "service": "Participar de Cursos de Capacitação e Eventos",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2023,
       "month": 2,
       "demand_channel": "Presencial"
@@ -14014,16 +14014,16 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 29,
-      "app_name": "cnh",
-      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "app_name": "veiculo",
+      "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2023,
       "month": 2,
       "demand_channel": "Presencial"
     },
     {
-      "total": 28,
-      "app_name": "veiculo",
-      "service": "Solicitar Transferência de Registro de Município do Veículo",
+      "total": 29,
+      "app_name": "cnh",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2023,
       "month": 2,
       "demand_channel": "Presencial"
@@ -14071,18 +14071,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 4,
       "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
-      "year": 2023,
-      "month": 2,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 4,
-      "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
       "month": 2,
       "demand_channel": "Digital"
+    },
+    {
+      "total": 4,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2023,
+      "month": 2,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 3,
@@ -14101,7 +14101,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 24241,
+      "total": 24323,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -14109,7 +14109,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 19289,
+      "total": 19359,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2023,
@@ -14117,7 +14117,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 9970,
+      "total": 9991,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14125,7 +14125,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7414,
+      "total": 7417,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14133,7 +14133,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 6111,
+      "total": 6112,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2023,
@@ -14141,7 +14141,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 3922,
+      "total": 3932,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2023,
@@ -14149,7 +14149,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3650,
+      "total": 3661,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2023,
@@ -14157,7 +14157,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2118,
+      "total": 2120,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
@@ -14165,7 +14165,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1981,
+      "total": 1991,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -14181,7 +14181,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1364,
+      "total": 1366,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2023,
@@ -14189,7 +14189,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1195,
+      "total": 1199,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2023,
@@ -14197,7 +14197,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 613,
+      "total": 615,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14213,7 +14213,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 524,
+      "total": 529,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2023,
@@ -14229,7 +14229,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 452,
+      "total": 454,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14237,7 +14237,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 388,
+      "total": 389,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2023,
@@ -14261,7 +14261,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 165,
+      "total": 169,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2023,
@@ -14269,7 +14269,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 121,
+      "total": 122,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14367,23 +14367,15 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2023,
-      "month": 3,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 3,
-      "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
       "month": 3,
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1,
+      "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
       "month": 3,
       "demand_channel": "Digital"
@@ -14398,6 +14390,14 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2023,
+      "month": 3,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 1,
       "app_name": "veiculo",
       "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2023,
@@ -14405,7 +14405,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 18956,
+      "total": 19014,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -14413,7 +14413,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 14891,
+      "total": 14942,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2023,
@@ -14421,7 +14421,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7581,
+      "total": 7595,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14429,7 +14429,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5997,
+      "total": 5996,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14437,7 +14437,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3147,
+      "total": 3158,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2023,
@@ -14445,7 +14445,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3091,
+      "total": 3102,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2023,
@@ -14453,7 +14453,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1699,
+      "total": 1701,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
@@ -14461,7 +14461,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1647,
+      "total": 1651,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -14477,7 +14477,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1216,
+      "total": 1221,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2023,
@@ -14493,7 +14493,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 531,
+      "total": 532,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14501,7 +14501,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 480,
+      "total": 481,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14509,7 +14509,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 438,
+      "total": 439,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2023,
@@ -14533,7 +14533,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 321,
+      "total": 322,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14549,7 +14549,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 164,
+      "total": 166,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2023,
@@ -14557,7 +14557,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 163,
+      "total": 164,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14606,16 +14606,16 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 30,
-      "app_name": "cnh",
-      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "app_name": "veiculo",
+      "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2023,
       "month": 4,
       "demand_channel": "Presencial"
     },
     {
-      "total": 29,
-      "app_name": "veiculo",
-      "service": "Solicitar Transferência de Registro de Município do Veículo",
+      "total": 30,
+      "app_name": "cnh",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2023,
       "month": 4,
       "demand_channel": "Presencial"
@@ -14671,7 +14671,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
       "month": 4,
       "demand_channel": "Não identificado"
@@ -14679,7 +14679,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
       "month": 4,
       "demand_channel": "Não identificado"
@@ -14693,7 +14693,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 22809,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2023,
+      "month": 4,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 22889,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -14701,7 +14709,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 17914,
+      "total": 17968,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2023,
@@ -14709,7 +14717,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 11842,
+      "total": 11847,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2023,
@@ -14717,7 +14725,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 8593,
+      "total": 8610,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14725,7 +14733,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6173,
+      "total": 6174,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14733,7 +14741,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3832,
+      "total": 3843,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2023,
@@ -14741,7 +14749,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3501,
+      "total": 3514,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2023,
@@ -14749,7 +14757,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1982,
+      "total": 1987,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -14757,7 +14765,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1931,
+      "total": 1934,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
@@ -14773,7 +14781,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1395,
+      "total": 1404,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2023,
@@ -14781,7 +14789,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1036,
+      "total": 1040,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2023,
@@ -14789,7 +14797,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 672,
+      "total": 677,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2023,
@@ -14805,7 +14813,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 619,
+      "total": 620,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14821,7 +14829,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 450,
+      "total": 451,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14853,7 +14861,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 144,
+      "total": 145,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -14893,7 +14901,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 37,
+      "total": 38,
       "app_name": "cnh",
       "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2023,
@@ -14951,7 +14959,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 4,
       "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
       "month": 5,
       "demand_channel": "Não identificado"
@@ -14959,7 +14967,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 4,
       "app_name": "cnh",
-      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
       "month": 5,
       "demand_channel": "Não identificado"
@@ -14981,7 +14989,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 20250,
+      "total": 20313,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -14989,7 +14997,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 15950,
+      "total": 16013,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2023,
@@ -14997,7 +15005,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 10620,
+      "total": 10716,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2023,
@@ -15005,7 +15013,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 7785,
+      "total": 7799,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -15021,7 +15029,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3821,
+      "total": 3828,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2023,
@@ -15029,7 +15037,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3815,
+      "total": 3824,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2023,
@@ -15037,7 +15045,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2058,
+      "total": 2061,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
@@ -15045,7 +15053,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1738,
+      "total": 1745,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -15061,7 +15069,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1408,
+      "total": 1412,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2023,
@@ -15069,7 +15077,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 883,
+      "total": 885,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2023,
@@ -15085,7 +15093,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 591,
+      "total": 595,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2023,
@@ -15101,7 +15109,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 413,
+      "total": 414,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -15117,7 +15125,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 345,
+      "total": 346,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2023,
@@ -15133,7 +15141,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 200,
+      "total": 202,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2023,
@@ -15199,18 +15207,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 11,
       "app_name": "cnh",
-      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
-      "year": 2023,
-      "month": 6,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 11,
-      "app_name": "cnh",
       "service": "Solicitar Certidão de Condutor",
       "year": 2023,
       "month": 6,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 11,
+      "app_name": "cnh",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "year": 2023,
+      "month": 6,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 9,
@@ -15261,7 +15269,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 22319,
+      "total": 22633,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2023,
@@ -15269,7 +15277,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 22223,
+      "total": 22290,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -15277,7 +15285,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 16749,
+      "total": 16808,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2023,
@@ -15285,7 +15293,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8299,
+      "total": 8315,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -15301,7 +15309,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4030,
+      "total": 4037,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2023,
@@ -15309,7 +15317,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3478,
+      "total": 3493,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2023,
@@ -15317,7 +15325,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2118,
+      "total": 2122,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
@@ -15333,7 +15341,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1623,
+      "total": 1630,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -15341,7 +15349,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1365,
+      "total": 1371,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2023,
@@ -15349,7 +15357,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 966,
+      "total": 970,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2023,
@@ -15365,7 +15373,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 561,
+      "total": 562,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2023,
@@ -15373,7 +15381,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 549,
+      "total": 551,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -15397,7 +15405,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 315,
+      "total": 317,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2023,
@@ -15479,18 +15487,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 13,
       "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
-      "year": 2023,
-      "month": 7,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 13,
-      "app_name": "cnh",
       "service": "Solicitar Certidão de Condutor",
       "year": 2023,
       "month": 7,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 13,
+      "app_name": "cnh",
+      "service": "Solicitar Primeira Habilitação - CNH",
+      "year": 2023,
+      "month": 7,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 13,
@@ -15519,7 +15527,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
       "month": 7,
       "demand_channel": "Não identificado"
@@ -15527,7 +15535,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
       "month": 7,
       "demand_channel": "Não identificado"
@@ -15542,14 +15550,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 1,
-      "app_name": "veiculo",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2023,
-      "month": 7,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 1,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2023,
@@ -15557,7 +15557,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 26176,
+      "total": 1,
+      "app_name": "veiculo",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2023,
+      "month": 7,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 26260,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -15565,7 +15573,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 19309,
+      "total": 19384,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2023,
@@ -15573,7 +15581,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8787,
+      "total": 8805,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -15581,7 +15589,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5948,
+      "total": 5949,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -15589,7 +15597,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 5716,
+      "total": 5764,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2023,
@@ -15597,7 +15605,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 3811,
+      "total": 3818,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2023,
@@ -15605,7 +15613,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3557,
+      "total": 3579,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2023,
@@ -15613,7 +15621,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2375,
+      "total": 2378,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
@@ -15621,7 +15629,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1855,
+      "total": 1862,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -15629,7 +15637,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1665,
+      "total": 1666,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
@@ -15637,7 +15645,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1566,
+      "total": 1574,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2023,
@@ -15645,7 +15653,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1057,
+      "total": 1061,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2023,
@@ -15653,7 +15661,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 632,
+      "total": 635,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2023,
@@ -15669,7 +15677,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 554,
+      "total": 555,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -15701,7 +15709,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 247,
+      "total": 252,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2023,
@@ -15798,14 +15806,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 5,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2023,
-      "month": 8,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 5,
       "app_name": "veiculo",
       "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2023,
@@ -15813,28 +15813,12 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3,
+      "total": 5,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2023,
       "month": 8,
       "demand_channel": "Não identificado"
-    },
-    {
-      "total": 3,
-      "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
-      "year": 2023,
-      "month": 8,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 3,
-      "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2023,
-      "month": 8,
-      "demand_channel": "Digital"
     },
     {
       "total": 3,
@@ -15845,6 +15829,30 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
+      "total": 3,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2023,
+      "month": 8,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 3,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2023,
+      "month": 8,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 3,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2023,
+      "month": 8,
+      "demand_channel": "Digital"
+    },
+    {
       "total": 1,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
@@ -15853,7 +15861,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 21229,
+      "total": 21301,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -15861,7 +15869,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 16662,
+      "total": 16713,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2023,
@@ -15869,7 +15877,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7604,
+      "total": 7616,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -15885,7 +15893,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3389,
+      "total": 3402,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2023,
@@ -15893,7 +15901,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3181,
+      "total": 3190,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2023,
@@ -15901,7 +15909,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2000,
+      "total": 2003,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
@@ -15909,7 +15917,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1923,
+      "total": 1956,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2023,
@@ -15917,7 +15925,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1680,
+      "total": 1685,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -15925,7 +15933,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1475,
+      "total": 1479,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2023,
@@ -15941,7 +15949,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 833,
+      "total": 837,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2023,
@@ -15957,7 +15965,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 517,
+      "total": 519,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2023,
@@ -15965,7 +15973,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 502,
+      "total": 505,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -15973,7 +15981,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 434,
+      "total": 435,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -16103,7 +16111,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2023,
       "month": 9,
       "demand_channel": "Não identificado"
@@ -16111,7 +16119,15 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2023,
+      "month": 9,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
       "month": 9,
       "demand_channel": "Não identificado"
@@ -16125,15 +16141,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
-      "year": 2023,
-      "month": 9,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 23359,
+      "total": 23438,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -16141,7 +16149,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 16935,
+      "total": 16990,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2023,
@@ -16149,7 +16157,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8030,
+      "total": 8045,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -16157,7 +16165,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6220,
+      "total": 6221,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -16165,7 +16173,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3560,
+      "total": 3571,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2023,
@@ -16173,7 +16181,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2962,
+      "total": 2967,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2023,
@@ -16181,7 +16189,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1991,
+      "total": 1995,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
@@ -16189,7 +16197,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1897,
+      "total": 1903,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -16197,7 +16205,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1502,
+      "total": 1503,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
@@ -16205,7 +16213,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1462,
+      "total": 1469,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2023,
@@ -16213,7 +16221,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 894,
+      "total": 897,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2023,
@@ -16245,7 +16253,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 514,
+      "total": 516,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2023,
@@ -16253,7 +16261,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 459,
+      "total": 466,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2023,
@@ -16269,7 +16277,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 259,
+      "total": 261,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2023,
@@ -16301,7 +16309,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 101,
+      "total": 102,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2023,
@@ -16359,7 +16367,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 8,
       "app_name": "cnh",
-      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
       "month": 10,
       "demand_channel": "Não identificado"
@@ -16367,7 +16375,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 8,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
       "month": 10,
       "demand_channel": "Não identificado"
@@ -16399,14 +16407,6 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 2,
       "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
-      "year": 2023,
-      "month": 10,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 2,
-      "app_name": "cnh",
       "service": "Solicitar Certidão de Condutor",
       "year": 2023,
       "month": 10,
@@ -16421,7 +16421,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 23445,
+      "total": 2,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2023,
+      "month": 10,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 23489,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -16429,7 +16437,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 16383,
+      "total": 16444,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2023,
@@ -16437,7 +16445,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8171,
+      "total": 8186,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -16445,7 +16453,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7407,
+      "total": 7523,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2023,
@@ -16461,7 +16469,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3527,
+      "total": 3540,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2023,
@@ -16469,7 +16477,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2675,
+      "total": 2683,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2023,
@@ -16477,7 +16485,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2359,
+      "total": 2365,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
@@ -16485,7 +16493,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1887,
+      "total": 1890,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -16501,7 +16509,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1399,
+      "total": 1406,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2023,
@@ -16509,7 +16517,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 870,
+      "total": 874,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2023,
@@ -16517,7 +16525,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 621,
+      "total": 622,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -16597,7 +16605,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 67,
+      "total": 68,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -16703,14 +16711,6 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
-      "year": 2023,
-      "month": 11,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 1,
-      "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2023,
       "month": 11,
@@ -16733,7 +16733,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 23092,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "year": 2023,
+      "month": 11,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 23163,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -16741,7 +16749,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 19017,
+      "total": 19086,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2023,
@@ -16749,7 +16757,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7919,
+      "total": 7932,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -16757,7 +16765,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5640,
+      "total": 5641,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -16765,7 +16773,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4044,
+      "total": 4061,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2023,
@@ -16773,7 +16781,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2689,
+      "total": 2693,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2023,
@@ -16781,7 +16789,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2419,
+      "total": 2428,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2023,
@@ -16789,7 +16797,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2009,
+      "total": 2014,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2023,
@@ -16797,7 +16805,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1885,
+      "total": 1889,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2023,
@@ -16813,7 +16821,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 826,
+      "total": 827,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2023,
@@ -16821,7 +16829,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 607,
+      "total": 609,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2023,
@@ -16829,7 +16837,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 430,
+      "total": 432,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2023,
@@ -16861,6 +16869,14 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
+      "total": 321,
+      "app_name": "veiculo",
+      "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
+      "year": 2023,
+      "month": 12,
+      "demand_channel": "Presencial"
+    },
+    {
       "total": 320,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
@@ -16869,15 +16885,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 319,
-      "app_name": "veiculo",
-      "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
-      "year": 2023,
-      "month": 12,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 189,
+      "total": 190,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2023,
@@ -16925,7 +16933,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 42,
+      "total": 43,
       "app_name": "cnh",
       "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2023,
@@ -16966,16 +16974,16 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 4,
-      "app_name": "divida-ativa",
-      "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2023,
       "month": 12,
       "demand_channel": "Não identificado"
     },
     {
       "total": 4,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "app_name": "divida-ativa",
+      "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2023,
       "month": 12,
       "demand_channel": "Não identificado"
@@ -17013,7 +17021,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 25976,
+      "total": 26064,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -17021,7 +17029,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 19214,
+      "total": 19295,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2024,
@@ -17029,7 +17037,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 10595,
+      "total": 10613,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -17037,7 +17045,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8758,
+      "total": 8901,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2024,
@@ -17053,7 +17061,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 5347,
+      "total": 5359,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2024,
@@ -17061,7 +17069,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3846,
+      "total": 3857,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2024,
@@ -17069,7 +17077,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2143,
+      "total": 2149,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -17077,7 +17085,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1978,
+      "total": 1982,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2024,
@@ -17085,7 +17093,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 861,
+      "total": 862,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2024,
@@ -17093,7 +17101,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 850,
+      "total": 855,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2024,
@@ -17109,7 +17117,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 661,
+      "total": 662,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -17117,7 +17125,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 526,
+      "total": 525,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -17125,7 +17133,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 516,
+      "total": 518,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2024,
@@ -17141,7 +17149,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 352,
+      "total": 353,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -17157,7 +17165,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 268,
+      "total": 269,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -17165,7 +17173,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 200,
+      "total": 201,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2024,
@@ -17181,7 +17189,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 156,
+      "total": 158,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2024,
@@ -17301,7 +17309,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 27837,
+      "total": 28211,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2024,
@@ -17309,7 +17317,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 24272,
+      "total": 24344,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -17317,7 +17325,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 18632,
+      "total": 18687,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2024,
@@ -17325,7 +17333,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8935,
+      "total": 8960,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -17341,7 +17349,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3858,
+      "total": 3871,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2024,
@@ -17349,7 +17357,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3561,
+      "total": 3571,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2024,
@@ -17357,7 +17365,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2072,
+      "total": 2078,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -17365,7 +17373,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1609,
+      "total": 1615,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2024,
@@ -17373,7 +17381,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1150,
+      "total": 1155,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2024,
@@ -17381,7 +17389,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 838,
+      "total": 841,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2024,
@@ -17389,7 +17397,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 733,
+      "total": 734,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2024,
@@ -17397,7 +17405,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 596,
+      "total": 597,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -17421,7 +17429,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 395,
+      "total": 396,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -17445,7 +17453,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 230,
+      "total": 231,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -17518,16 +17526,16 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 40,
-      "app_name": "cnh",
-      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "app_name": "veiculo",
+      "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2024,
       "month": 2,
       "demand_channel": "Presencial"
     },
     {
       "total": 40,
-      "app_name": "veiculo",
-      "service": "Solicitar Transferência de Registro de Município do Veículo",
+      "app_name": "cnh",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2024,
       "month": 2,
       "demand_channel": "Presencial"
@@ -17542,19 +17550,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 14,
-      "app_name": "procon-consumidor",
-      "service": "Registrar Reclamação no Procon Estadual",
-      "year": 2024,
-      "month": 2,
-      "demand_channel": "Telefone"
-    },
-    {
-      "total": 13,
       "app_name": "cnh",
       "service": "Solicitar Certidão de Condutor",
       "year": 2024,
       "month": 2,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 14,
+      "app_name": "procon-consumidor",
+      "service": "Registrar Reclamação no Procon Estadual",
+      "year": 2024,
+      "month": 2,
+      "demand_channel": "Telefone"
     },
     {
       "total": 12,
@@ -17591,7 +17599,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 2,
       "demand_channel": "Não identificado"
@@ -17599,7 +17607,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 2,
       "demand_channel": "Não identificado"
@@ -17623,10 +17631,10 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "procon-consumidor",
-      "service": "Solicitar Orientações sobre Direitos do Consumidor",
+      "service": "Registrar Reclamação no Procon Estadual",
       "year": 2024,
       "month": 2,
-      "demand_channel": "Telefone"
+      "demand_channel": "App"
     },
     {
       "total": 1,
@@ -17639,10 +17647,10 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "procon-consumidor",
-      "service": "Registrar Reclamação no Procon Estadual",
+      "service": "Solicitar Orientações sobre Direitos do Consumidor",
       "year": 2024,
       "month": 2,
-      "demand_channel": "App"
+      "demand_channel": "Telefone"
     },
     {
       "total": 1,
@@ -17653,7 +17661,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 25799,
+      "total": 25888,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -17661,7 +17669,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 19777,
+      "total": 19842,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2024,
@@ -17669,7 +17677,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 13543,
+      "total": 13742,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2024,
@@ -17677,7 +17685,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 10129,
+      "total": 10145,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -17693,7 +17701,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4149,
+      "total": 4165,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2024,
@@ -17701,7 +17709,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3226,
+      "total": 3235,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2024,
@@ -17709,7 +17717,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2315,
+      "total": 2322,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -17717,7 +17725,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1973,
+      "total": 1978,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2024,
@@ -17725,7 +17733,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1293,
+      "total": 1296,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2024,
@@ -17741,7 +17749,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 926,
+      "total": 931,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2024,
@@ -17757,7 +17765,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 539,
+      "total": 541,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2024,
@@ -17765,7 +17773,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 474,
+      "total": 475,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -17781,7 +17789,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 300,
+      "total": 301,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2024,
@@ -17797,7 +17805,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 251,
+      "total": 254,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2024,
@@ -17805,7 +17813,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 212,
+      "total": 213,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2024,
@@ -17830,19 +17838,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 135,
-      "app_name": "mt-saude",
-      "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2024,
-      "month": 3,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 135,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 3,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 135,
+      "app_name": "mt-saude",
+      "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2024,
+      "month": 3,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 94,
@@ -17855,18 +17863,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 60,
       "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
-      "year": 2024,
-      "month": 3,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 60,
-      "app_name": "cnh",
       "service": "Solicitar Certidão de Condutor",
       "year": 2024,
       "month": 3,
       "demand_channel": "Não identificado"
+    },
+    {
+      "total": 60,
+      "app_name": "cnh",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "year": 2024,
+      "month": 3,
+      "demand_channel": "Presencial"
     },
     {
       "total": 50,
@@ -17958,14 +17966,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 3,
-      "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2024,
-      "month": 3,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 3,
       "app_name": "veiculo",
       "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2024,
@@ -17973,17 +17973,9 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2,
-      "app_name": "procon-consumidor",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2024,
-      "month": 3,
-      "demand_channel": "E-mail"
-    },
-    {
-      "total": 2,
+      "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 3,
       "demand_channel": "Digital"
@@ -18013,6 +18005,22 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
+      "total": 2,
+      "app_name": "procon-consumidor",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2024,
+      "month": 3,
+      "demand_channel": "E-mail"
+    },
+    {
+      "total": 2,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2024,
+      "month": 3,
+      "demand_channel": "Digital"
+    },
+    {
       "total": 1,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
@@ -18021,7 +18029,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 28420,
+      "total": 28504,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -18029,7 +18037,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 20896,
+      "total": 20958,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2024,
@@ -18037,7 +18045,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 9832,
+      "total": 9855,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -18053,7 +18061,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4472,
+      "total": 4491,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2024,
@@ -18061,7 +18069,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3467,
+      "total": 3477,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2024,
@@ -18069,7 +18077,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2542,
+      "total": 2554,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -18077,7 +18085,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2228,
+      "total": 2234,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2024,
@@ -18093,7 +18101,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1370,
+      "total": 1378,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2024,
@@ -18101,7 +18109,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 949,
+      "total": 954,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2024,
@@ -18109,7 +18117,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 755,
+      "total": 756,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2024,
@@ -18125,7 +18133,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 566,
+      "total": 570,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2024,
@@ -18141,7 +18149,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 397,
+      "total": 398,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -18205,7 +18213,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "E-mail"
     },
     {
-      "total": 139,
+      "total": 140,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2024,
@@ -18221,7 +18229,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 121,
+      "total": 122,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -18318,11 +18326,11 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 6,
-      "app_name": "procon-consumidor",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 4,
-      "demand_channel": "E-mail"
+      "demand_channel": "Digital"
     },
     {
       "total": 6,
@@ -18334,11 +18342,11 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 6,
-      "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "app_name": "procon-consumidor",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2024,
       "month": 4,
-      "demand_channel": "Digital"
+      "demand_channel": "E-mail"
     },
     {
       "total": 5,
@@ -18358,14 +18366,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 3,
-      "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
-      "year": 2024,
-      "month": 4,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 3,
       "app_name": "procon-consumidor",
       "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2024,
@@ -18373,17 +18373,9 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Telefone"
     },
     {
-      "total": 2,
+      "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
-      "year": 2024,
-      "month": 4,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 2,
-      "app_name": "procon-consumidor",
-      "service": "Registrar Reclamação no Procon Estadual",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 4,
       "demand_channel": "Não identificado"
@@ -18395,6 +18387,30 @@ window.PAINEL_CIDADAO_DATA = {
       "year": 2024,
       "month": 4,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 2,
+      "app_name": "procon-consumidor",
+      "service": "Registrar Reclamação no Procon Estadual",
+      "year": 2024,
+      "month": 4,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 2,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2024,
+      "month": 4,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 1,
+      "app_name": "procon-consumidor",
+      "service": "Solicitar Orientações sobre Direitos do Consumidor",
+      "year": 2024,
+      "month": 4,
+      "demand_channel": "Correspondência"
     },
     {
       "total": 1,
@@ -18421,15 +18437,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1,
-      "app_name": "procon-consumidor",
-      "service": "Solicitar Orientações sobre Direitos do Consumidor",
-      "year": 2024,
-      "month": 4,
-      "demand_channel": "Correspondência"
-    },
-    {
-      "total": 27172,
+      "total": 27255,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -18437,7 +18445,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 21464,
+      "total": 21553,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2024,
@@ -18445,7 +18453,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8966,
+      "total": 8984,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -18461,7 +18469,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4420,
+      "total": 4431,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2024,
@@ -18469,7 +18477,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4178,
+      "total": 4190,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2024,
@@ -18477,7 +18485,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2533,
+      "total": 2544,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -18485,7 +18493,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2099,
+      "total": 2105,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2024,
@@ -18501,7 +18509,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1335,
+      "total": 1344,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2024,
@@ -18509,7 +18517,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 824,
+      "total": 825,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2024,
@@ -18525,7 +18533,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 736,
+      "total": 738,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2024,
@@ -18533,7 +18541,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 556,
+      "total": 557,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -18565,7 +18573,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 312,
+      "total": 314,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2024,
@@ -18573,7 +18581,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Telefone"
     },
     {
-      "total": 306,
+      "total": 307,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2024,
@@ -18581,7 +18589,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 240,
+      "total": 243,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2024,
@@ -18597,7 +18605,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 213,
+      "total": 214,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -18629,7 +18637,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 114,
+      "total": 115,
       "app_name": "cnh",
       "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2024,
@@ -18750,14 +18758,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 4,
-      "app_name": "veiculo",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2024,
-      "month": 5,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 4,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -18771,6 +18771,14 @@ window.PAINEL_CIDADAO_DATA = {
       "year": 2024,
       "month": 5,
       "demand_channel": "Telefone"
+    },
+    {
+      "total": 4,
+      "app_name": "veiculo",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2024,
+      "month": 5,
+      "demand_channel": "Presencial"
     },
     {
       "total": 3,
@@ -18797,7 +18805,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 26396,
+      "total": 26487,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -18805,7 +18813,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 19680,
+      "total": 19760,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2024,
@@ -18813,7 +18821,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8833,
+      "total": 8847,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -18821,7 +18829,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5202,
+      "total": 5211,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2024,
@@ -18837,7 +18845,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4441,
+      "total": 4455,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2024,
@@ -18845,7 +18853,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2745,
+      "total": 2752,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -18853,7 +18861,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2072,
+      "total": 2084,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2024,
@@ -18869,7 +18877,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1505,
+      "total": 1515,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2024,
@@ -18877,7 +18885,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 816,
+      "total": 818,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2024,
@@ -18885,7 +18893,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 774,
+      "total": 780,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2024,
@@ -18893,7 +18901,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 648,
+      "total": 649,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2024,
@@ -18901,7 +18909,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 541,
+      "total": 542,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -18957,7 +18965,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 200,
+      "total": 199,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2024,
@@ -19045,7 +19053,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 37,
+      "total": 38,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2024,
@@ -19079,7 +19087,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 13,
       "app_name": "procon-consumidor",
-      "service": "Solicitar Orientações sobre Direitos do Consumidor",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2024,
       "month": 6,
       "demand_channel": "Presencial"
@@ -19087,7 +19095,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 13,
       "app_name": "procon-consumidor",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "service": "Solicitar Orientações sobre Direitos do Consumidor",
       "year": 2024,
       "month": 6,
       "demand_channel": "Presencial"
@@ -19159,6 +19167,14 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2024,
+      "month": 6,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 1,
+      "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 6,
@@ -19173,15 +19189,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "E-mail"
     },
     {
-      "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2024,
-      "month": 6,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 30127,
+      "total": 30207,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -19189,7 +19197,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 23442,
+      "total": 23510,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2024,
@@ -19197,7 +19205,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 9832,
+      "total": 9847,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -19213,7 +19221,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 5094,
+      "total": 5117,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2024,
@@ -19221,7 +19229,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4248,
+      "total": 4260,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2024,
@@ -19229,7 +19237,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3955,
+      "total": 3994,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2024,
@@ -19237,7 +19245,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 3109,
+      "total": 3122,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -19245,7 +19253,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2218,
+      "total": 2221,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2024,
@@ -19253,7 +19261,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1701,
+      "total": 1715,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2024,
@@ -19261,7 +19269,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1682,
+      "total": 1684,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2024,
@@ -19269,7 +19277,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 980,
+      "total": 986,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2024,
@@ -19277,7 +19285,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 852,
+      "total": 854,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2024,
@@ -19285,7 +19293,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 751,
+      "total": 752,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2024,
@@ -19341,7 +19349,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 272,
+      "total": 273,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -19365,7 +19373,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 188,
+      "total": 190,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2024,
@@ -19381,7 +19389,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 169,
+      "total": 171,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -19389,7 +19397,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 139,
+      "total": 140,
       "app_name": "cnh",
       "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2024,
@@ -19479,7 +19487,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 5,
       "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2024,
       "month": 7,
       "demand_channel": "Não identificado"
@@ -19487,7 +19495,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 5,
       "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 7,
       "demand_channel": "Não identificado"
@@ -19499,14 +19507,6 @@ window.PAINEL_CIDADAO_DATA = {
       "year": 2024,
       "month": 7,
       "demand_channel": "Presencial"
-    },
-    {
-      "total": 3,
-      "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
-      "year": 2024,
-      "month": 7,
-      "demand_channel": "Não identificado"
     },
     {
       "total": 3,
@@ -19523,6 +19523,14 @@ window.PAINEL_CIDADAO_DATA = {
       "year": 2024,
       "month": 7,
       "demand_channel": "Digital"
+    },
+    {
+      "total": 3,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2024,
+      "month": 7,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 2,
@@ -19559,14 +19567,6 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "procon-consumidor",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2024,
-      "month": 7,
-      "demand_channel": "Telefone"
-    },
-    {
-      "total": 1,
-      "app_name": "procon-consumidor",
       "service": "Solicitar Orientações sobre Direitos do Consumidor",
       "year": 2024,
       "month": 7,
@@ -19581,7 +19581,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Ministério Publico"
     },
     {
-      "total": 28427,
+      "total": 1,
+      "app_name": "procon-consumidor",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2024,
+      "month": 7,
+      "demand_channel": "Telefone"
+    },
+    {
+      "total": 28505,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -19589,7 +19597,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 22318,
+      "total": 22390,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2024,
@@ -19597,7 +19605,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 10238,
+      "total": 10369,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2024,
@@ -19605,7 +19613,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 8024,
+      "total": 8048,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -19621,7 +19629,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4404,
+      "total": 4422,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2024,
@@ -19629,7 +19637,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4125,
+      "total": 4138,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2024,
@@ -19637,7 +19645,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3023,
+      "total": 3034,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -19645,7 +19653,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2159,
+      "total": 2166,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2024,
@@ -19653,7 +19661,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1587,
+      "total": 1596,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2024,
@@ -19669,7 +19677,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 888,
+      "total": 891,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2024,
@@ -19677,7 +19685,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 737,
+      "total": 740,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2024,
@@ -19693,7 +19701,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 591,
+      "total": 592,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2024,
@@ -19725,7 +19733,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Telefone"
     },
     {
-      "total": 301,
+      "total": 302,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2024,
@@ -19733,7 +19741,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 298,
+      "total": 299,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2024,
@@ -19749,7 +19757,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 268,
+      "total": 271,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2024,
@@ -19805,7 +19813,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "App"
     },
     {
-      "total": 85,
+      "total": 87,
       "app_name": "cnh",
       "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2024,
@@ -19870,19 +19878,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 5,
+      "app_name": "procon-consumidor",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2024,
+      "month": 8,
+      "demand_channel": "Telefone"
+    },
+    {
+      "total": 5,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 8,
       "demand_channel": "Digital"
-    },
-    {
-      "total": 5,
-      "app_name": "procon-consumidor",
-      "service": "Solicitar Orientações sobre Direitos do Consumidor",
-      "year": 2024,
-      "month": 8,
-      "demand_channel": "Presencial"
     },
     {
       "total": 5,
@@ -19895,10 +19903,10 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 5,
       "app_name": "procon-consumidor",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "service": "Solicitar Orientações sobre Direitos do Consumidor",
       "year": 2024,
       "month": 8,
-      "demand_channel": "Telefone"
+      "demand_channel": "Presencial"
     },
     {
       "total": 4,
@@ -19919,18 +19927,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 2,
       "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
-      "year": 2024,
-      "month": 8,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 2,
-      "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 8,
       "demand_channel": "Digital"
+    },
+    {
+      "total": 2,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2024,
+      "month": 8,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 1,
@@ -19957,7 +19965,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 26893,
+      "total": 26986,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -19965,7 +19973,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 19776,
+      "total": 19856,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2024,
@@ -19973,7 +19981,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8099,
+      "total": 8117,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -19989,7 +19997,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3740,
+      "total": 3749,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2024,
@@ -19997,7 +20005,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3391,
+      "total": 3405,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2024,
@@ -20005,7 +20013,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2784,
+      "total": 2786,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -20013,7 +20021,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1874,
+      "total": 1877,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2024,
@@ -20029,7 +20037,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1336,
+      "total": 1341,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2024,
@@ -20037,7 +20045,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 792,
+      "total": 797,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2024,
@@ -20045,7 +20053,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 639,
+      "total": 641,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -20053,7 +20061,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 571,
+      "total": 573,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2024,
@@ -20093,7 +20101,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 302,
+      "total": 303,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2024,
@@ -20133,7 +20141,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 190,
+      "total": 191,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2024,
@@ -20149,7 +20157,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "App"
     },
     {
-      "total": 131,
+      "total": 130,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -20173,7 +20181,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 71,
+      "total": 72,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2024,
@@ -20205,7 +20213,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 24,
+      "total": 25,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2024,
@@ -20270,8 +20278,16 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 2,
+      "app_name": "procon-consumidor",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2024,
+      "month": 9,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 2,
       "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 9,
       "demand_channel": "Não identificado"
@@ -20290,23 +20306,39 @@ window.PAINEL_CIDADAO_DATA = {
       "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2024,
       "month": 9,
-      "demand_channel": "Presencial"
+      "demand_channel": "Telefone"
     },
     {
       "total": 2,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2024,
       "month": 9,
       "demand_channel": "Não identificado"
     },
     {
-      "total": 2,
-      "app_name": "procon-consumidor",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 9,
-      "demand_channel": "Telefone"
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 1,
+      "app_name": "procon-consumidor",
+      "service": "Solicitar Orientações sobre Direitos do Consumidor",
+      "year": 2024,
+      "month": 9,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 1,
+      "app_name": "procon-consumidor",
+      "service": "Fazer Denúncia contra Estabelecimento Comercial no Procon Estadual",
+      "year": 2024,
+      "month": 9,
+      "demand_channel": "Presencial"
     },
     {
       "total": 1,
@@ -20325,31 +20357,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "E-mail"
     },
     {
-      "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
-      "year": 2024,
-      "month": 9,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 1,
-      "app_name": "procon-consumidor",
-      "service": "Fazer Denúncia contra Estabelecimento Comercial no Procon Estadual",
-      "year": 2024,
-      "month": 9,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 1,
-      "app_name": "procon-consumidor",
-      "service": "Solicitar Orientações sobre Direitos do Consumidor",
-      "year": 2024,
-      "month": 9,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 30063,
+      "total": 30144,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -20357,7 +20365,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 21760,
+      "total": 21840,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2024,
@@ -20365,7 +20373,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8970,
+      "total": 8986,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -20381,7 +20389,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4095,
+      "total": 4107,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2024,
@@ -20389,7 +20397,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3425,
+      "total": 3438,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2024,
@@ -20397,7 +20405,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3149,
+      "total": 3158,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -20405,7 +20413,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2204,
+      "total": 2206,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2024,
@@ -20421,7 +20429,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1684,
+      "total": 1689,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2024,
@@ -20429,7 +20437,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1346,
+      "total": 1348,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2024,
@@ -20437,9 +20445,17 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 836,
+      "total": 839,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
+      "year": 2024,
+      "month": 10,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 702,
+      "app_name": "veiculo",
+      "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2024,
       "month": 10,
       "demand_channel": "Presencial"
@@ -20451,14 +20467,6 @@ window.PAINEL_CIDADAO_DATA = {
       "year": 2024,
       "month": 10,
       "demand_channel": "Telefone"
-    },
-    {
-      "total": 699,
-      "app_name": "veiculo",
-      "service": "Solicitar Inclusão ou Baixa de Gravame",
-      "year": 2024,
-      "month": 10,
-      "demand_channel": "Presencial"
     },
     {
       "total": 646,
@@ -20477,7 +20485,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 456,
+      "total": 458,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -20493,7 +20501,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 254,
+      "total": 256,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -20517,7 +20525,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 220,
+      "total": 221,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2024,
@@ -20565,7 +20573,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 98,
+      "total": 99,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2024,
@@ -20581,9 +20589,9 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 79,
+      "total": 81,
       "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2024,
       "month": 10,
       "demand_channel": "Presencial"
@@ -20591,7 +20599,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 79,
       "app_name": "cnh",
-      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2024,
       "month": 10,
       "demand_channel": "Presencial"
@@ -20679,7 +20687,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 4,
       "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 10,
       "demand_channel": "Não identificado"
@@ -20687,7 +20695,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 4,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2024,
       "month": 10,
       "demand_channel": "Não identificado"
@@ -20703,10 +20711,10 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 2,
       "app_name": "procon-consumidor",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "service": "Fazer Denúncia contra Estabelecimento Comercial no Procon Estadual",
       "year": 2024,
       "month": 10,
-      "demand_channel": "Telefone"
+      "demand_channel": "Presencial"
     },
     {
       "total": 2,
@@ -20719,10 +20727,10 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 2,
       "app_name": "procon-consumidor",
-      "service": "Fazer Denúncia contra Estabelecimento Comercial no Procon Estadual",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2024,
       "month": 10,
-      "demand_channel": "Presencial"
+      "demand_channel": "Telefone"
     },
     {
       "total": 1,
@@ -20757,7 +20765,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 28601,
+      "total": 28704,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -20765,7 +20773,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 21498,
+      "total": 21566,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2024,
@@ -20773,7 +20781,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8805,
+      "total": 8812,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -20789,7 +20797,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3978,
+      "total": 3990,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2024,
@@ -20797,7 +20805,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3172,
+      "total": 3187,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -20805,7 +20813,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3043,
+      "total": 3060,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2024,
@@ -20813,7 +20821,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2390,
+      "total": 2396,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2024,
@@ -20829,7 +20837,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1525,
+      "total": 1531,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2024,
@@ -20837,7 +20845,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 746,
+      "total": 749,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2024,
@@ -20845,7 +20853,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 661,
+      "total": 662,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2024,
@@ -20853,7 +20861,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 652,
+      "total": 654,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2024,
@@ -20869,7 +20877,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 501,
+      "total": 502,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -20877,7 +20885,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 490,
+      "total": 491,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -20885,7 +20893,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 393,
+      "total": 400,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2024,
@@ -20893,7 +20901,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 391,
+      "total": 392,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2024,
@@ -20917,7 +20925,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 276,
+      "total": 277,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2024,
@@ -20933,7 +20941,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 266,
+      "total": 267,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2024,
@@ -21015,7 +21023,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 9,
       "app_name": "cnh",
-      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2024,
       "month": 11,
       "demand_channel": "Não identificado"
@@ -21023,7 +21031,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 9,
       "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2024,
       "month": 11,
       "demand_channel": "Não identificado"
@@ -21062,6 +21070,14 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 4,
+      "app_name": "procon-consumidor",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2024,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 4,
       "app_name": "veiculo",
       "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2024,
@@ -21077,20 +21093,20 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 4,
-      "app_name": "procon-consumidor",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2024,
-      "month": 11,
-      "demand_channel": "Presencial"
-    },
-    {
       "total": 3,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 11,
       "demand_channel": "Não identificado"
+    },
+    {
+      "total": 2,
+      "app_name": "procon-consumidor",
+      "service": "Registrar Reclamação no Procon Estadual",
+      "year": 2024,
+      "month": 11,
+      "demand_channel": "Ministério Publico"
     },
     {
       "total": 2,
@@ -21101,12 +21117,20 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2024,
+      "month": 11,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 1,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2024,
       "month": 11,
-      "demand_channel": "Ministério Publico"
+      "demand_channel": "Não identificado"
     },
     {
       "total": 1,
@@ -21125,23 +21149,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1,
-      "app_name": "procon-consumidor",
-      "service": "Registrar Reclamação no Procon Estadual",
-      "year": 2024,
-      "month": 11,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
-      "year": 2024,
-      "month": 11,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 27029,
+      "total": 27136,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -21149,7 +21157,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 22643,
+      "total": 22733,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2024,
@@ -21157,7 +21165,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8523,
+      "total": 8540,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -21165,7 +21173,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8364,
+      "total": 8465,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2024,
@@ -21173,7 +21181,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 4477,
+      "total": 4490,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2024,
@@ -21181,7 +21189,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3825,
+      "total": 3827,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -21189,7 +21197,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3066,
+      "total": 3074,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2024,
@@ -21197,7 +21205,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2856,
+      "total": 2859,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2024,
@@ -21205,7 +21213,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2268,
+      "total": 2282,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2024,
@@ -21221,7 +21229,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1980,
+      "total": 1989,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2024,
@@ -21229,7 +21237,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 774,
+      "total": 775,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2024,
@@ -21237,7 +21245,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 730,
+      "total": 731,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2024,
@@ -21245,7 +21253,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 532,
+      "total": 534,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2024,
@@ -21253,7 +21261,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 432,
+      "total": 433,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -21269,7 +21277,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 385,
+      "total": 387,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -21277,7 +21285,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 379,
+      "total": 382,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2024,
@@ -21301,7 +21309,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 280,
+      "total": 281,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2024,
@@ -21309,7 +21317,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 212,
+      "total": 213,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
@@ -21325,7 +21333,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Telefone"
     },
     {
-      "total": 181,
+      "total": 182,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2024,
@@ -21439,22 +21447,6 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 2,
       "app_name": "procon-consumidor",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2024,
-      "month": 12,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 2,
-      "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
-      "year": 2024,
-      "month": 12,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 2,
-      "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2024,
       "month": 12,
@@ -21471,10 +21463,26 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 2,
       "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2024,
+      "month": 12,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 2,
+      "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 12,
       "demand_channel": "Não identificado"
+    },
+    {
+      "total": 2,
+      "app_name": "procon-consumidor",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2024,
+      "month": 12,
+      "demand_channel": "Presencial"
     },
     {
       "total": 1,
@@ -21486,11 +21494,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 1,
-      "app_name": "procon-consumidor",
-      "service": "Solicitar Orientações sobre Direitos do Consumidor",
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2024,
       "month": 12,
-      "demand_channel": "Não identificado"
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 1,
+      "app_name": "celiaco",
+      "service": "Solicitar Carteira de Celíaco",
+      "year": 2024,
+      "month": 12,
+      "demand_channel": "Digital"
     },
     {
       "total": 1,
@@ -21506,26 +21522,18 @@ window.PAINEL_CIDADAO_DATA = {
       "service": "Solicitar Carteira de Celíaco",
       "year": 2024,
       "month": 12,
-      "demand_channel": "Digital"
+      "demand_channel": "Não identificado"
     },
     {
       "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2024,
-      "month": 12,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 1,
-      "app_name": "celiaco",
-      "service": "Solicitar Carteira de Celíaco",
+      "app_name": "procon-consumidor",
+      "service": "Solicitar Orientações sobre Direitos do Consumidor",
       "year": 2024,
       "month": 12,
       "demand_channel": "Não identificado"
     },
     {
-      "total": 29965,
+      "total": 30056,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -21533,7 +21541,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 21722,
+      "total": 21808,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -21541,7 +21549,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 11087,
+      "total": 11106,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -21549,7 +21557,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8786,
+      "total": 8897,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2025,
@@ -21557,7 +21565,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 6565,
+      "total": 6566,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -21565,7 +21573,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4972,
+      "total": 4997,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2025,
@@ -21573,7 +21581,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3567,
+      "total": 3579,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2025,
@@ -21581,7 +21589,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3369,
+      "total": 3377,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -21589,7 +21597,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2411,
+      "total": 2418,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2025,
@@ -21605,7 +21613,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 871,
+      "total": 873,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2025,
@@ -21613,7 +21621,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 761,
+      "total": 764,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2025,
@@ -21621,7 +21629,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 759,
+      "total": 763,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2025,
@@ -21629,7 +21637,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 711,
+      "total": 713,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -21645,7 +21653,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 610,
+      "total": 612,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -21653,7 +21661,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 594,
+      "total": 596,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -21677,7 +21685,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 328,
+      "total": 329,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2025,
@@ -21685,7 +21693,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 314,
+      "total": 316,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -21693,7 +21701,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 306,
+      "total": 307,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2025,
@@ -21749,7 +21757,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 112,
+      "total": 113,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2025,
@@ -21814,14 +21822,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 6,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2025,
-      "month": 1,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 6,
       "app_name": "procon-consumidor",
       "service": "Solicitar Orientações sobre Direitos do Consumidor",
       "year": 2025,
@@ -21829,9 +21829,25 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "App"
     },
     {
+      "total": 6,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2025,
+      "month": 1,
+      "demand_channel": "Não identificado"
+    },
+    {
       "total": 5,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2025,
+      "month": 1,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 4,
+      "app_name": "procon-consumidor",
+      "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
       "month": 1,
       "demand_channel": "Não identificado"
@@ -21847,10 +21863,10 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 4,
       "app_name": "procon-consumidor",
-      "service": "Registrar Reclamação no Procon Estadual",
+      "service": "Solicitar Orientações sobre Direitos do Consumidor",
       "year": 2025,
       "month": 1,
-      "demand_channel": "Não identificado"
+      "demand_channel": "Presencial"
     },
     {
       "total": 4,
@@ -21861,12 +21877,12 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 4,
-      "app_name": "procon-consumidor",
-      "service": "Solicitar Orientações sobre Direitos do Consumidor",
+      "total": 3,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
       "month": 1,
-      "demand_channel": "Presencial"
+      "demand_channel": "Não identificado"
     },
     {
       "total": 3,
@@ -21875,14 +21891,6 @@ window.PAINEL_CIDADAO_DATA = {
       "year": 2025,
       "month": 1,
       "demand_channel": "Digital"
-    },
-    {
-      "total": 3,
-      "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2025,
-      "month": 1,
-      "demand_channel": "Não identificado"
     },
     {
       "total": 2,
@@ -21901,7 +21909,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Telefone"
     },
     {
-      "total": 28191,
+      "total": 28267,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -21909,7 +21917,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 23623,
+      "total": 23708,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -21917,7 +21925,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 21035,
+      "total": 21310,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2025,
@@ -21925,7 +21933,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 8782,
+      "total": 8794,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -21933,7 +21941,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4760,
+      "total": 4761,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -21941,7 +21949,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4093,
+      "total": 4105,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2025,
@@ -21949,7 +21957,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3526,
+      "total": 3544,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2025,
@@ -21957,7 +21965,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3338,
+      "total": 3344,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -21965,7 +21973,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1698,
+      "total": 1701,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2025,
@@ -21973,7 +21981,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1398,
+      "total": 1399,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2025,
@@ -21981,7 +21989,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1341,
+      "total": 1349,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2025,
@@ -21989,7 +21997,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 747,
+      "total": 752,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2025,
@@ -21997,7 +22005,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 709,
+      "total": 710,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2025,
@@ -22005,7 +22013,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 648,
+      "total": 649,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -22029,7 +22037,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 523,
+      "total": 526,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -22037,7 +22045,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 394,
+      "total": 395,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2025,
@@ -22134,14 +22142,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 56,
-      "app_name": "divida-ativa",
-      "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
-      "year": 2025,
-      "month": 2,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 56,
       "app_name": "cnd",
       "service": "Emitir Certidão Negativa de Débitos - CND",
       "year": 2025,
@@ -22149,7 +22149,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 36,
+      "total": 56,
+      "app_name": "divida-ativa",
+      "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
+      "year": 2025,
+      "month": 2,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 37,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2025,
@@ -22173,7 +22181,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "App"
     },
     {
-      "total": 16,
+      "total": 17,
       "app_name": "cnh",
       "service": "Solicitar Certidão de Condutor",
       "year": 2025,
@@ -22206,14 +22214,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 6,
-      "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2025,
-      "month": 2,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 6,
       "app_name": "celiaco",
       "service": "Solicitar Carteira de Celíaco",
       "year": 2025,
@@ -22237,12 +22237,12 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3,
-      "app_name": "veiculo",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "total": 6,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
       "month": 2,
-      "demand_channel": "Presencial"
+      "demand_channel": "Digital"
     },
     {
       "total": 3,
@@ -22251,6 +22251,14 @@ window.PAINEL_CIDADAO_DATA = {
       "year": 2025,
       "month": 2,
       "demand_channel": "Não identificado"
+    },
+    {
+      "total": 3,
+      "app_name": "veiculo",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2025,
+      "month": 2,
+      "demand_channel": "Presencial"
     },
     {
       "total": 2,
@@ -22279,10 +22287,10 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "procon-consumidor",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
       "month": 2,
-      "demand_channel": "App"
+      "demand_channel": "Não identificado"
     },
     {
       "total": 1,
@@ -22295,13 +22303,13 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "procon-consumidor",
-      "service": "Registrar Reclamação no Procon Estadual",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2025,
       "month": 2,
-      "demand_channel": "Não identificado"
+      "demand_channel": "App"
     },
     {
-      "total": 30104,
+      "total": 30451,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2025,
@@ -22309,7 +22317,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 28562,
+      "total": 28658,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -22317,7 +22325,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 22476,
+      "total": 22544,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -22325,7 +22333,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7458,
+      "total": 7469,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -22333,7 +22341,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4244,
+      "total": 4262,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2025,
@@ -22349,7 +22357,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3560,
+      "total": 3578,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2025,
@@ -22357,7 +22365,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3452,
+      "total": 3466,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -22365,7 +22373,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1933,
+      "total": 1936,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2025,
@@ -22381,7 +22389,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1286,
+      "total": 1288,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2025,
@@ -22389,7 +22397,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 773,
+      "total": 778,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2025,
@@ -22397,7 +22405,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 715,
+      "total": 717,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -22405,7 +22413,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 713,
+      "total": 716,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2025,
@@ -22413,7 +22421,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 695,
+      "total": 696,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -22421,7 +22429,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 627,
+      "total": 628,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2025,
@@ -22453,7 +22461,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 347,
+      "total": 352,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2025,
@@ -22461,7 +22469,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 330,
+      "total": 332,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2025,
@@ -22509,7 +22517,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 144,
+      "total": 145,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -22517,7 +22525,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Telefone"
     },
     {
-      "total": 137,
+      "total": 138,
       "app_name": "cnh",
       "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2025,
@@ -22525,7 +22533,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 130,
+      "total": 131,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -22549,7 +22557,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 37,
+      "total": 38,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2025,
@@ -22682,7 +22690,7 @@ window.PAINEL_CIDADAO_DATA = {
       "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2025,
       "month": 3,
-      "demand_channel": "Presencial"
+      "demand_channel": "Telefone"
     },
     {
       "total": 2,
@@ -22690,7 +22698,7 @@ window.PAINEL_CIDADAO_DATA = {
       "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2025,
       "month": 3,
-      "demand_channel": "Telefone"
+      "demand_channel": "Presencial"
     },
     {
       "total": 2,
@@ -22717,7 +22725,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 29157,
+      "total": 29246,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -22725,7 +22733,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 22700,
+      "total": 22778,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -22733,7 +22741,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8485,
+      "total": 8567,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2025,
@@ -22741,7 +22749,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 5173,
+      "total": 5180,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -22749,7 +22757,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4142,
+      "total": 4156,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2025,
@@ -22757,7 +22765,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3695,
+      "total": 3699,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -22765,7 +22773,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3266,
+      "total": 3288,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2025,
@@ -22789,7 +22797,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1860,
+      "total": 1864,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2025,
@@ -22805,7 +22813,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1349,
+      "total": 1355,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2025,
@@ -22813,7 +22821,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1049,
+      "total": 1051,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2025,
@@ -22877,7 +22885,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 343,
+      "total": 344,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2025,
@@ -22885,7 +22893,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 281,
+      "total": 282,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -22893,7 +22901,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 265,
+      "total": 266,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2025,
@@ -22925,7 +22933,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "App"
     },
     {
-      "total": 160,
+      "total": 162,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -22941,7 +22949,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Telefone"
     },
     {
-      "total": 116,
+      "total": 117,
       "app_name": "cnh",
       "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2025,
@@ -22982,16 +22990,16 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 23,
-      "app_name": "cnh",
-      "service": "Solicitar Certidão de Condutor",
+      "app_name": "procon-consumidor",
+      "service": "Solicitar Orientações sobre Direitos do Consumidor",
       "year": 2025,
       "month": 4,
       "demand_channel": "Presencial"
     },
     {
       "total": 23,
-      "app_name": "procon-consumidor",
-      "service": "Solicitar Orientações sobre Direitos do Consumidor",
+      "app_name": "cnh",
+      "service": "Solicitar Certidão de Condutor",
       "year": 2025,
       "month": 4,
       "demand_channel": "Presencial"
@@ -23014,6 +23022,14 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 11,
+      "app_name": "autista",
+      "service": "Solicitar Carteira de Autista",
+      "year": 2025,
+      "month": 4,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 11,
       "app_name": "celiaco",
       "service": "Solicitar Carteira de Celíaco",
       "year": 2025,
@@ -23024,14 +23040,6 @@ window.PAINEL_CIDADAO_DATA = {
       "total": 11,
       "app_name": "celiaco",
       "service": "Solicitar Carteira de Celíaco",
-      "year": 2025,
-      "month": 4,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 11,
-      "app_name": "autista",
-      "service": "Solicitar Carteira de Autista",
       "year": 2025,
       "month": 4,
       "demand_channel": "Não identificado"
@@ -23069,7 +23077,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 5,
+      "total": 6,
       "app_name": "procon-consumidor",
       "service": "Solicitar Orientações sobre Direitos do Consumidor",
       "year": 2025,
@@ -23078,16 +23086,16 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 3,
-      "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "app_name": "procon-consumidor",
+      "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
       "month": 4,
       "demand_channel": "Não identificado"
     },
     {
       "total": 3,
-      "app_name": "procon-consumidor",
-      "service": "Registrar Reclamação no Procon Estadual",
+      "app_name": "cnh",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2025,
       "month": 4,
       "demand_channel": "Não identificado"
@@ -23102,19 +23110,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 2,
-      "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2025,
-      "month": 4,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 2,
       "app_name": "procon-consumidor",
       "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2025,
       "month": 4,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 2,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2025,
+      "month": 4,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 1,
@@ -23149,7 +23157,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Telefone"
     },
     {
-      "total": 29349,
+      "total": 29454,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -23157,7 +23165,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 22698,
+      "total": 22777,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -23165,7 +23173,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6848,
+      "total": 6861,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -23181,7 +23189,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 4460,
+      "total": 4481,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2025,
@@ -23189,7 +23197,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3874,
+      "total": 3886,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -23197,7 +23205,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3677,
+      "total": 3689,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2025,
@@ -23205,7 +23213,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 3491,
+      "total": 3519,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2025,
@@ -23213,7 +23221,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3086,
+      "total": 3087,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -23221,7 +23229,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2549,
+      "total": 2557,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2025,
@@ -23229,7 +23237,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1437,
+      "total": 1439,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2025,
@@ -23245,7 +23253,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1236,
+      "total": 1237,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2025,
@@ -23253,7 +23261,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 916,
+      "total": 920,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2025,
@@ -23269,7 +23277,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 783,
+      "total": 785,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2025,
@@ -23277,7 +23285,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 698,
+      "total": 699,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -23285,15 +23293,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 681,
-      "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2025,
-      "month": 5,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 677,
+      "total": 683,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2025,
@@ -23301,7 +23301,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 590,
+      "total": 682,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2025,
+      "month": 5,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 593,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -23309,7 +23317,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 446,
+      "total": 447,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -23341,7 +23349,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "E-mail"
     },
     {
-      "total": 233,
+      "total": 235,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2025,
@@ -23357,7 +23365,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "App"
     },
     {
-      "total": 184,
+      "total": 186,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -23373,7 +23381,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 169,
+      "total": 167,
       "app_name": "autista",
       "service": "Solicitar Carteira de Autista",
       "year": 2025,
@@ -23438,14 +23446,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 16,
-      "app_name": "procon-consumidor",
-      "service": "Solicitar Orientações sobre Direitos do Consumidor",
-      "year": 2025,
-      "month": 5,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 16,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -23453,12 +23453,12 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 15,
-      "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "total": 16,
+      "app_name": "procon-consumidor",
+      "service": "Solicitar Orientações sobre Direitos do Consumidor",
       "year": 2025,
       "month": 5,
-      "demand_channel": "Não identificado"
+      "demand_channel": "Presencial"
     },
     {
       "total": 15,
@@ -23467,6 +23467,14 @@ window.PAINEL_CIDADAO_DATA = {
       "year": 2025,
       "month": 5,
       "demand_channel": "Digital"
+    },
+    {
+      "total": 15,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2025,
+      "month": 5,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 13,
@@ -23511,26 +23519,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
-      "year": 2025,
-      "month": 5,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 3,
-      "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
       "month": 5,
       "demand_channel": "Não identificado"
     },
     {
-      "total": 2,
+      "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
       "month": 5,
-      "demand_channel": "Não identificado"
+      "demand_channel": "Digital"
     },
     {
       "total": 2,
@@ -23541,12 +23541,20 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Telefone"
     },
     {
-      "total": 1,
-      "app_name": "veiculo",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "total": 2,
+      "app_name": "cnh",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2025,
       "month": 5,
-      "demand_channel": "Presencial"
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 1,
+      "app_name": "procon-consumidor",
+      "service": "Registrar Reclamação no Procon Estadual",
+      "year": 2025,
+      "month": 5,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 1,
@@ -23558,14 +23566,14 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 1,
-      "app_name": "procon-consumidor",
-      "service": "Registrar Reclamação no Procon Estadual",
+      "app_name": "veiculo",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2025,
       "month": 5,
-      "demand_channel": "Não identificado"
+      "demand_channel": "Presencial"
     },
     {
-      "total": 28023,
+      "total": 28112,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -23573,7 +23581,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 20999,
+      "total": 21077,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -23597,7 +23605,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 6997,
+      "total": 7001,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -23605,7 +23613,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4417,
+      "total": 4434,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2025,
@@ -23613,7 +23621,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3670,
+      "total": 3679,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -23629,7 +23637,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3444,
+      "total": 3468,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2025,
@@ -23637,7 +23645,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2749,
+      "total": 2752,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2025,
@@ -23645,17 +23653,9 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2669,
+      "total": 2673,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
-      "year": 2025,
-      "month": 6,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 1901,
-      "app_name": "autista",
-      "service": "Solicitar Carteira de Autista",
       "year": 2025,
       "month": 6,
       "demand_channel": "Não identificado"
@@ -23669,7 +23669,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1380,
+      "total": 1850,
+      "app_name": "autista",
+      "service": "Solicitar Carteira de Autista",
+      "year": 2025,
+      "month": 6,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 1383,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2025,
@@ -23693,7 +23701,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 780,
+      "total": 782,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -23701,7 +23709,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 753,
+      "total": 755,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2025,
@@ -23709,7 +23717,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 741,
+      "total": 750,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2025,
@@ -23717,7 +23725,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 567,
+      "total": 568,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -23757,7 +23765,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 253,
+      "total": 256,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -23887,6 +23895,14 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 2,
       "app_name": "cnh",
+      "service": "Participar de Cursos de Capacitação e Eventos",
+      "year": 2025,
+      "month": 6,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 2,
+      "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
       "month": 6,
@@ -23901,9 +23917,9 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2,
+      "total": 1,
       "app_name": "cnh",
-      "service": "Participar de Cursos de Capacitação e Eventos",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
       "month": 6,
       "demand_channel": "Não identificado"
@@ -23911,7 +23927,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2025,
       "month": 6,
       "demand_channel": "Não identificado"
@@ -23925,15 +23941,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
-      "year": 2025,
-      "month": 6,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 31663,
+      "total": 31759,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -23941,7 +23949,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 24913,
+      "total": 25004,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -23949,7 +23957,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 22173,
+      "total": 22177,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2025,
@@ -23965,7 +23973,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 6242,
+      "total": 6245,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -23973,7 +23981,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5036,
+      "total": 5060,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2025,
@@ -23981,7 +23989,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4352,
+      "total": 4370,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -23989,7 +23997,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4147,
+      "total": 4148,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -23997,7 +24005,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3670,
+      "total": 3693,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2025,
@@ -24013,7 +24021,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 2490,
+      "total": 2492,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2025,
@@ -24037,7 +24045,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1670,
+      "total": 1678,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2025,
@@ -24045,7 +24053,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 975,
+      "total": 957,
       "app_name": "autista",
       "service": "Solicitar Carteira de Autista",
       "year": 2025,
@@ -24061,7 +24069,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 847,
+      "total": 850,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2025,
@@ -24069,7 +24077,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 776,
+      "total": 775,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -24077,7 +24085,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 767,
+      "total": 773,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2025,
@@ -24093,7 +24101,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 584,
+      "total": 585,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -24117,7 +24125,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 402,
+      "total": 403,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2025,
@@ -24149,7 +24157,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 196,
+      "total": 197,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -24165,7 +24173,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 110,
+      "total": 111,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -24173,7 +24181,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 89,
+      "total": 90,
       "app_name": "cnh",
       "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2025,
@@ -24197,7 +24205,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 46,
+      "total": 47,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2025,
@@ -24247,14 +24255,6 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 4,
       "app_name": "procon-consumidor",
-      "service": "Registrar Reclamação no Procon Estadual",
-      "year": 2025,
-      "month": 7,
-      "demand_channel": "Ministério Publico"
-    },
-    {
-      "total": 4,
-      "app_name": "procon-consumidor",
       "service": "Solicitar Orientações sobre Direitos do Consumidor",
       "year": 2025,
       "month": 7,
@@ -24269,12 +24269,12 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2,
-      "app_name": "veiculo",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "total": 4,
+      "app_name": "procon-consumidor",
+      "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
       "month": 7,
-      "demand_channel": "Presencial"
+      "demand_channel": "Ministério Publico"
     },
     {
       "total": 2,
@@ -24283,6 +24283,14 @@ window.PAINEL_CIDADAO_DATA = {
       "year": 2025,
       "month": 7,
       "demand_channel": "Digital"
+    },
+    {
+      "total": 2,
+      "app_name": "veiculo",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2025,
+      "month": 7,
+      "demand_channel": "Presencial"
     },
     {
       "total": 1,
@@ -24301,7 +24309,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 29581,
+      "total": 29678,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -24309,7 +24317,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 23159,
+      "total": 23245,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -24317,7 +24325,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 16006,
+      "total": 16171,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2025,
@@ -24333,7 +24341,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 5858,
+      "total": 5867,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -24341,7 +24349,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4434,
+      "total": 4447,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -24349,7 +24357,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4374,
+      "total": 4387,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2025,
@@ -24365,7 +24373,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2481,
+      "total": 2501,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2025,
@@ -24381,7 +24389,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 2320,
+      "total": 2325,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -24389,7 +24397,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1997,
+      "total": 2007,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2025,
@@ -24397,7 +24405,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1590,
+      "total": 1598,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2025,
@@ -24413,7 +24421,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 784,
+      "total": 787,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2025,
@@ -24421,7 +24429,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 692,
+      "total": 691,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -24429,7 +24437,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "App"
     },
     {
-      "total": 630,
+      "total": 632,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2025,
@@ -24437,7 +24445,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 609,
+      "total": 611,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2025,
@@ -24445,7 +24453,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 523,
+      "total": 525,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -24453,7 +24461,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 471,
+      "total": 472,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -24477,7 +24485,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 275,
+      "total": 276,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -24517,7 +24525,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "E-mail"
     },
     {
-      "total": 177,
+      "total": 178,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -24541,7 +24549,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 81,
+      "total": 79,
       "app_name": "autista",
       "service": "Solicitar Carteira de Autista",
       "year": 2025,
@@ -24557,7 +24565,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 48,
+      "total": 49,
       "app_name": "procon-consumidor",
       "service": "Solicitar Orientações sobre Direitos do Consumidor",
       "year": 2025,
@@ -24623,15 +24631,15 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
       "month": 8,
-      "demand_channel": "Digital"
+      "demand_channel": "Não identificado"
     },
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
       "month": 8,
       "demand_channel": "Digital"
@@ -24647,13 +24655,13 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
       "month": 8,
-      "demand_channel": "Não identificado"
+      "demand_channel": "Digital"
     },
     {
-      "total": 32053,
+      "total": 32141,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -24661,7 +24669,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 22502,
+      "total": 22588,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -24669,7 +24677,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 11089,
+      "total": 11207,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2025,
@@ -24685,7 +24693,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 7289,
+      "total": 7304,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -24693,7 +24701,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5047,
+      "total": 5063,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2025,
@@ -24701,7 +24709,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4773,
+      "total": 4780,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -24709,7 +24717,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3673,
+      "total": 3674,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -24725,7 +24733,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 2359,
+      "total": 2377,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2025,
@@ -24733,7 +24741,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2147,
+      "total": 2149,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2025,
@@ -24741,7 +24749,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2027,
+      "total": 2031,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -24749,7 +24757,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1558,
+      "total": 1561,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2025,
@@ -24757,7 +24765,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 865,
+      "total": 864,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2025,
@@ -24765,7 +24773,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 790,
+      "total": 792,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2025,
@@ -24781,7 +24789,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "App"
     },
     {
-      "total": 603,
+      "total": 604,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -24789,7 +24797,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 595,
+      "total": 598,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2025,
@@ -24797,7 +24805,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 521,
+      "total": 525,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -24813,7 +24821,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 376,
+      "total": 378,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2025,
@@ -24845,7 +24853,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 234,
+      "total": 237,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -24853,7 +24861,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 187,
+      "total": 188,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -24885,7 +24893,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Telefone"
     },
     {
-      "total": 83,
+      "total": 84,
       "app_name": "procon-consumidor",
       "service": "Solicitar Orientações sobre Direitos do Consumidor",
       "year": 2025,
@@ -24941,20 +24949,20 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
+      "total": 7,
+      "app_name": "cnh",
+      "service": "Solicitar Certidão de Condutor",
+      "year": 2025,
+      "month": 9,
+      "demand_channel": "Presencial"
+    },
+    {
       "total": 6,
       "app_name": "celiaco",
       "service": "Solicitar Carteira de Celíaco",
       "year": 2025,
       "month": 9,
       "demand_channel": "Digital"
-    },
-    {
-      "total": 6,
-      "app_name": "cnh",
-      "service": "Solicitar Certidão de Condutor",
-      "year": 2025,
-      "month": 9,
-      "demand_channel": "Presencial"
     },
     {
       "total": 5,
@@ -24966,14 +24974,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
-      "year": 2025,
-      "month": 9,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 1,
       "app_name": "procon-consumidor",
       "service": "Fazer Denúncia contra Estabelecimento Comercial no Procon Estadual",
       "year": 2025,
@@ -24981,7 +24981,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "App"
     },
     {
-      "total": 32500,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2025,
+      "month": 9,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 32623,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -24989,7 +24997,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 24170,
+      "total": 24271,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -24997,7 +25005,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7655,
+      "total": 7664,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -25013,7 +25021,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 5413,
+      "total": 5435,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2025,
@@ -25021,7 +25029,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4958,
+      "total": 4976,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -25029,7 +25037,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3981,
+      "total": 3980,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -25037,7 +25045,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2186,
+      "total": 2196,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2025,
@@ -25045,7 +25053,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1718,
+      "total": 1723,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2025,
@@ -25053,7 +25061,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1663,
+      "total": 1680,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2025,
@@ -25061,7 +25069,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1536,
+      "total": 1537,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2025,
@@ -25069,7 +25077,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1218,
+      "total": 1219,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -25085,7 +25093,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 832,
+      "total": 836,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2025,
@@ -25093,7 +25101,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 667,
+      "total": 668,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2025,
@@ -25117,7 +25125,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "App"
     },
     {
-      "total": 506,
+      "total": 516,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2025,
@@ -25125,7 +25133,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 503,
+      "total": 507,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -25133,7 +25141,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 459,
+      "total": 458,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -25181,7 +25189,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 147,
+      "total": 148,
       "app_name": "cnh",
       "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2025,
@@ -25189,7 +25197,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 103,
+      "total": 104,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -25246,6 +25254,14 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 11,
+      "app_name": "procon-consumidor",
+      "service": "Registrar Reclamação no Procon Estadual",
+      "year": 2025,
+      "month": 10,
+      "demand_channel": "E-mail"
+    },
+    {
+      "total": 11,
       "app_name": "cnh",
       "service": "Solicitar Certidão de Condutor",
       "year": 2025,
@@ -25261,25 +25277,17 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "App"
     },
     {
-      "total": 11,
-      "app_name": "procon-consumidor",
-      "service": "Registrar Reclamação no Procon Estadual",
-      "year": 2025,
-      "month": 10,
-      "demand_channel": "E-mail"
-    },
-    {
       "total": 7,
-      "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "app_name": "celiaco",
+      "service": "Solicitar Carteira de Celíaco",
       "year": 2025,
       "month": 10,
       "demand_channel": "Não identificado"
     },
     {
       "total": 7,
-      "app_name": "celiaco",
-      "service": "Solicitar Carteira de Celíaco",
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
       "month": 10,
       "demand_channel": "Não identificado"
@@ -25295,7 +25303,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
       "month": 10,
       "demand_channel": "Não identificado"
@@ -25303,10 +25311,18 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
       "month": 10,
       "demand_channel": "Não identificado"
+    },
+    {
+      "total": 2,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2025,
+      "month": 10,
+      "demand_channel": "Digital"
     },
     {
       "total": 1,
@@ -25325,7 +25341,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 29460,
+      "total": 29567,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -25333,7 +25349,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 23217,
+      "total": 23303,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -25341,7 +25357,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7250,
+      "total": 7263,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -25349,7 +25365,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4852,
+      "total": 4967,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2025,
@@ -25357,7 +25373,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 4686,
+      "total": 4702,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -25365,7 +25381,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4386,
+      "total": 4397,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2025,
@@ -25373,7 +25389,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3819,
+      "total": 3820,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -25389,7 +25405,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 2370,
+      "total": 2379,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2025,
@@ -25397,7 +25413,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1683,
+      "total": 1691,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2025,
@@ -25405,7 +25421,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1470,
+      "total": 1482,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2025,
@@ -25413,7 +25429,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1373,
+      "total": 1374,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2025,
@@ -25437,7 +25453,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "App"
     },
     {
-      "total": 718,
+      "total": 728,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -25445,7 +25461,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 705,
+      "total": 710,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2025,
@@ -25453,7 +25469,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 539,
+      "total": 541,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2025,
@@ -25469,7 +25485,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 482,
+      "total": 485,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -25493,7 +25509,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 342,
+      "total": 344,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -25509,7 +25525,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 294,
+      "total": 297,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2025,
@@ -25541,7 +25557,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 104,
+      "total": 105,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -25574,19 +25590,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 16,
-      "app_name": "celiaco",
-      "service": "Solicitar Carteira de Celíaco",
-      "year": 2025,
-      "month": 11,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 16,
       "app_name": "procon-consumidor",
       "service": "Solicitar Orientações sobre Direitos do Consumidor",
       "year": 2025,
       "month": 11,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 16,
+      "app_name": "celiaco",
+      "service": "Solicitar Carteira de Celíaco",
+      "year": 2025,
+      "month": 11,
+      "demand_channel": "Digital"
     },
     {
       "total": 11,
@@ -25661,7 +25677,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 30905,
+      "total": 31027,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -25669,7 +25685,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 25520,
+      "total": 25619,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -25677,7 +25693,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 19169,
+      "total": 19661,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2025,
@@ -25685,7 +25701,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 5916,
+      "total": 5926,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -25693,7 +25709,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5605,
+      "total": 5629,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2025,
@@ -25701,7 +25717,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5130,
+      "total": 5135,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2025,
@@ -25709,7 +25725,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4064,
+      "total": 4063,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -25717,7 +25733,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3010,
+      "total": 3017,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2025,
@@ -25725,7 +25741,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2206,
+      "total": 2214,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2025,
@@ -25757,7 +25773,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 796,
+      "total": 803,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2025,
@@ -25765,7 +25781,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 771,
+      "total": 776,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2025,
@@ -25773,7 +25789,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 766,
+      "total": 770,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2025,
@@ -25781,7 +25797,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 553,
+      "total": 556,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2025,
@@ -25789,7 +25805,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 450,
+      "total": 451,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2025,
@@ -25805,7 +25821,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "App"
     },
     {
-      "total": 416,
+      "total": 417,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2025,
@@ -25813,7 +25829,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 412,
+      "total": 414,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2025,
@@ -25893,7 +25909,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "E-mail"
     },
     {
-      "total": 45,
+      "total": 46,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2025,
@@ -25959,13 +25975,21 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2025,
+      "month": 12,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 1,
+      "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2025,
       "month": 12,
       "demand_channel": "Digital"
     },
     {
-      "total": 31438,
+      "total": 31568,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
@@ -25973,7 +25997,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 23975,
+      "total": 24066,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -25989,7 +26013,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 6055,
+      "total": 6067,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -25997,7 +26021,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4874,
+      "total": 4883,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
@@ -26005,7 +26029,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4689,
+      "total": 4690,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26013,7 +26037,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4470,
+      "total": 4490,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2026,
@@ -26021,7 +26045,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4239,
+      "total": 4258,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2026,
@@ -26029,7 +26053,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2630,
+      "total": 2634,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2026,
@@ -26037,7 +26061,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 2221,
+      "total": 2222,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2026,
@@ -26045,7 +26069,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1987,
+      "total": 1993,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2026,
@@ -26053,7 +26077,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1794,
+      "total": 1800,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2026,
@@ -26061,7 +26085,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 960,
+      "total": 963,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2026,
@@ -26077,7 +26101,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 874,
+      "total": 873,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2026,
@@ -26085,7 +26109,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "App"
     },
     {
-      "total": 763,
+      "total": 768,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2026,
@@ -26101,7 +26125,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 615,
+      "total": 618,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26117,7 +26141,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 580,
+      "total": 583,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2026,
@@ -26125,7 +26149,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 489,
+      "total": 494,
       "app_name": "procon-consumidor",
       "service": "Solicitar Orientações sobre Direitos do Consumidor",
       "year": 2026,
@@ -26141,7 +26165,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 411,
+      "total": 415,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2026,
@@ -26149,7 +26173,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 404,
+      "total": 407,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26157,7 +26181,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 348,
+      "total": 349,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -26165,7 +26189,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 258,
+      "total": 260,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2026,
@@ -26189,7 +26213,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 181,
+      "total": 183,
       "app_name": "cnh",
       "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2026,
@@ -26197,7 +26221,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 178,
+      "total": 179,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26278,6 +26302,14 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 2,
+      "app_name": "procon-consumidor",
+      "service": "Registrar Reclamação no Procon Estadual",
+      "year": 2026,
+      "month": 1,
+      "demand_channel": "Ministério Publico"
+    },
+    {
+      "total": 2,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26294,27 +26326,11 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 2,
-      "app_name": "procon-consumidor",
-      "service": "Registrar Reclamação no Procon Estadual",
-      "year": 2026,
-      "month": 1,
-      "demand_channel": "Ministério Publico"
-    },
-    {
-      "total": 2,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
       "month": 1,
       "demand_channel": "Não identificado"
-    },
-    {
-      "total": 1,
-      "app_name": "veiculo",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2026,
-      "month": 1,
-      "demand_channel": "Presencial"
     },
     {
       "total": 1,
@@ -26341,7 +26357,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "E-mail"
     },
     {
-      "total": 36094,
+      "total": 1,
+      "app_name": "veiculo",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2026,
+      "month": 1,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 36669,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2026,
@@ -26349,9 +26373,17 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 28815,
+      "total": 28902,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
+      "year": 2026,
+      "month": 2,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 22828,
+      "app_name": "veiculo",
+      "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
       "month": 2,
       "demand_channel": "Presencial"
@@ -26365,15 +26397,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 22733,
-      "app_name": "veiculo",
-      "service": "Solicitar Transferência de Propriedade do Veículo",
-      "year": 2026,
-      "month": 2,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 13730,
+      "total": 13732,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2026,
@@ -26381,7 +26405,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 5165,
+      "total": 5176,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
@@ -26389,7 +26413,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4502,
+      "total": 4511,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2026,
@@ -26397,7 +26421,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3856,
+      "total": 3872,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26405,7 +26429,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3354,
+      "total": 3353,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26413,7 +26437,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2800,
+      "total": 2836,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2026,
@@ -26421,7 +26445,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1295,
+      "total": 1302,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2026,
@@ -26429,7 +26453,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1286,
+      "total": 1289,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2026,
@@ -26445,7 +26469,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 676,
+      "total": 679,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2026,
@@ -26453,7 +26477,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 564,
+      "total": 566,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2026,
@@ -26461,7 +26485,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 494,
+      "total": 499,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26469,7 +26493,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 486,
+      "total": 492,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26477,7 +26501,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 476,
+      "total": 479,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26485,7 +26509,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 407,
+      "total": 409,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -26493,7 +26517,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 376,
+      "total": 377,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26509,7 +26533,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 314,
+      "total": 318,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26517,7 +26541,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 171,
+      "total": 180,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2026,
@@ -26525,7 +26549,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 146,
+      "total": 150,
       "app_name": "cnh",
       "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2026,
@@ -26541,7 +26565,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 136,
+      "total": 137,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26549,7 +26573,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 123,
+      "total": 125,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2026,
@@ -26574,19 +26598,19 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 13,
-      "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 2,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 13,
       "app_name": "procon-consumidor",
       "service": "Registrar Reclamação no Procon Estadual",
       "year": 2026,
       "month": 2,
       "demand_channel": "App"
+    },
+    {
+      "total": 13,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 2,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 11,
@@ -26623,7 +26647,23 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 2,
       "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 2,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 2,
+      "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 2,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2026,
       "month": 2,
       "demand_channel": "Não identificado"
@@ -26635,14 +26675,6 @@ window.PAINEL_CIDADAO_DATA = {
       "year": 2026,
       "month": 2,
       "demand_channel": "App"
-    },
-    {
-      "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
-      "year": 2026,
-      "month": 2,
-      "demand_channel": "Não identificado"
     },
     {
       "total": 1,
@@ -26661,7 +26693,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 49894,
+      "total": 51778,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2026,
@@ -26669,7 +26701,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 35145,
+      "total": 35284,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
@@ -26677,7 +26709,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 31715,
+      "total": 31817,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -26693,7 +26725,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 6434,
+      "total": 6449,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
@@ -26701,7 +26733,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 5504,
+      "total": 5533,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2026,
@@ -26709,7 +26741,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1830,
+      "total": 1835,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2026,
@@ -26717,7 +26749,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 939,
+      "total": 941,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2026,
@@ -26725,7 +26757,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 827,
+      "total": 830,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2026,
@@ -26733,7 +26765,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 559,
+      "total": 562,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -26749,7 +26781,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 452,
+      "total": 514,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26757,7 +26789,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 198,
+      "total": 271,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26765,7 +26797,23 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 120,
+      "total": 171,
+      "app_name": "cnh",
+      "service": "Solicitar Primeira Habilitação - CNH",
+      "year": 2026,
+      "month": 3,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 129,
+      "app_name": "cnh",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "year": 2026,
+      "month": 3,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 123,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2026,
@@ -26773,28 +26821,12 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 106,
-      "app_name": "cnh",
-      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
-      "year": 2026,
-      "month": 3,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 83,
+      "total": 104,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2026,
       "month": 3,
       "demand_channel": "Digital"
-    },
-    {
-      "total": 83,
-      "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
-      "year": 2026,
-      "month": 3,
-      "demand_channel": "Presencial"
     },
     {
       "total": 72,
@@ -26805,7 +26837,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 65,
+      "total": 71,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 3,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 70,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2026,
@@ -26813,15 +26853,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 58,
-      "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 3,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 44,
+      "total": 65,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26829,7 +26861,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 30,
+      "total": 54,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26837,7 +26869,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 18,
+      "total": 37,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 3,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 33,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -26845,15 +26885,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 17,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 3,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 13,
+      "total": 16,
       "app_name": "cnh",
       "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2026,
@@ -26861,23 +26893,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 10,
-      "app_name": "procon-consumidor",
-      "service": "Registrar Reclamação no Procon Estadual",
-      "year": 2026,
-      "month": 3,
-      "demand_channel": "App"
-    },
-    {
-      "total": 9,
+      "total": 16,
       "app_name": "cnh",
-      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
       "month": 3,
       "demand_channel": "Presencial"
     },
     {
-      "total": 7,
+      "total": 12,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2026,
@@ -26885,9 +26909,17 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 7,
+      "total": 11,
+      "app_name": "procon-consumidor",
+      "service": "Registrar Reclamação no Procon Estadual",
+      "year": 2026,
+      "month": 3,
+      "demand_channel": "App"
+    },
+    {
+      "total": 11,
       "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2026,
       "month": 3,
       "demand_channel": "Presencial"
@@ -26917,15 +26949,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 31078,
-      "app_name": "veiculo",
-      "service": "Emitir Comunicado de Venda de Veículo",
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
-      "month": 4,
-      "demand_channel": "Presencial"
+      "month": 3,
+      "demand_channel": "Digital"
     },
     {
-      "total": 30844,
+      "total": 32633,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2026,
@@ -26933,7 +26965,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 28494,
+      "total": 31199,
+      "app_name": "veiculo",
+      "service": "Emitir Comunicado de Venda de Veículo",
+      "year": 2026,
+      "month": 4,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 28603,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -26941,7 +26981,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6359,
+      "total": 6369,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
@@ -26957,7 +26997,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 5363,
+      "total": 5383,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2026,
@@ -26965,7 +27005,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1700,
+      "total": 1708,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2026,
@@ -26973,7 +27013,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 975,
+      "total": 980,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2026,
@@ -26981,7 +27021,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 870,
+      "total": 874,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2026,
@@ -26989,7 +27029,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 625,
+      "total": 629,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -26997,7 +27037,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 433,
+      "total": 436,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2026,
@@ -27005,7 +27045,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 303,
+      "total": 295,
       "app_name": "autista",
       "service": "Solicitar Carteira de Autista",
       "year": 2026,
@@ -27013,7 +27053,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 153,
+      "total": 159,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2026,
@@ -27021,7 +27061,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 82,
+      "total": 122,
+      "app_name": "cnh",
+      "service": "Solicitar Primeira Habilitação - CNH",
+      "year": 2026,
+      "month": 4,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 87,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2026,
@@ -27037,17 +27085,65 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 29,
+      "total": 70,
       "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
       "month": 4,
       "demand_channel": "Presencial"
     },
     {
-      "total": 25,
+      "total": 50,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 4,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 49,
+      "app_name": "cnh",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "year": 2026,
+      "month": 4,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 33,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 4,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 33,
+      "app_name": "cnh",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "year": 2026,
+      "month": 4,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 28,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 4,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 24,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 4,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 20,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
       "month": 4,
       "demand_channel": "Presencial"
@@ -27055,31 +27151,15 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 15,
       "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 4,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 14,
-      "app_name": "cnh",
-      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
       "month": 4,
       "demand_channel": "Presencial"
     },
     {
-      "total": 9,
+      "total": 10,
       "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 4,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 8,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
       "month": 4,
       "demand_channel": "Presencial"
@@ -27087,26 +27167,10 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 8,
       "app_name": "cnh",
-      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
-      "year": 2026,
-      "month": 4,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 7,
-      "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2026,
       "month": 4,
       "demand_channel": "Presencial"
-    },
-    {
-      "total": 7,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 4,
-      "demand_channel": "Digital"
     },
     {
       "total": 6,
@@ -27117,9 +27181,9 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 5,
+      "total": 4,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2026,
       "month": 4,
       "demand_channel": "Presencial"
@@ -27135,7 +27199,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 3,
       "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2026,
       "month": 4,
       "demand_channel": "Presencial"
@@ -27157,15 +27221,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "App"
     },
     {
-      "total": 2,
-      "app_name": "cnh",
-      "service": "Participar de Cursos de Capacitação e Eventos",
-      "year": 2026,
-      "month": 4,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 2,
+      "total": 3,
       "app_name": "cnh",
       "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2026,
@@ -27173,23 +27229,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2,
-      "app_name": "cnh",
-      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
-      "year": 2026,
-      "month": 4,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2026,
-      "month": 4,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 31515,
+      "total": 31616,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
@@ -27197,7 +27237,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 29644,
+      "total": 29745,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -27205,7 +27245,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 9480,
+      "total": 10638,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2026,
@@ -27213,7 +27253,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 6667,
+      "total": 6681,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
@@ -27221,7 +27261,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 5153,
+      "total": 5173,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2026,
@@ -27237,7 +27277,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1847,
+      "total": 1850,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2026,
@@ -27245,7 +27285,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1292,
+      "total": 1225,
       "app_name": "autista",
       "service": "Solicitar Carteira de Autista",
       "year": 2026,
@@ -27253,7 +27293,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 981,
+      "total": 982,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2026,
@@ -27261,7 +27301,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 883,
+      "total": 887,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2026,
@@ -27269,7 +27309,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 701,
+      "total": 704,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -27277,7 +27317,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 413,
+      "total": 414,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2026,
@@ -27285,7 +27325,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 283,
+      "total": 288,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2026,
@@ -27293,15 +27333,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 54,
-      "app_name": "veiculo",
-      "service": "Solicitar Transferência de Registro de Município do Veículo",
-      "year": 2026,
-      "month": 5,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 47,
+      "total": 150,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2026,
@@ -27309,7 +27341,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 27,
+      "total": 65,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -27317,15 +27349,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 19,
-      "app_name": "divida-ativa",
-      "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
+      "total": 53,
+      "app_name": "veiculo",
+      "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2026,
       "month": 5,
-      "demand_channel": "Não identificado"
+      "demand_channel": "Presencial"
     },
     {
-      "total": 11,
+      "total": 43,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -27333,7 +27365,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 9,
+      "total": 35,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2026,
@@ -27341,7 +27373,23 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 9,
+      "total": 31,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 5,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 28,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 5,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 26,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2026,
@@ -27349,9 +27397,41 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 9,
+      "total": 22,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 5,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 22,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 5,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 20,
+      "app_name": "divida-ativa",
+      "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
+      "year": 2026,
+      "month": 5,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 20,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 5,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 12,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
       "month": 5,
       "demand_channel": "Presencial"
@@ -27366,51 +27446,43 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 8,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 5,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 8,
-      "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 5,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 6,
-      "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 5,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 5,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 5,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 3,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 5,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 3,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2026,
       "month": 5,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 6,
+      "app_name": "cnh",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "year": 2026,
+      "month": 5,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 4,
+      "app_name": "cnh",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "year": 2026,
+      "month": 5,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 3,
+      "app_name": "cnh",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2026,
+      "month": 5,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 3,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 5,
+      "demand_channel": "Não identificado"
     },
     {
       "total": 1,
@@ -27423,13 +27495,21 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 5,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Certidão de Condutor",
       "year": 2026,
       "month": 5,
       "demand_channel": "Presencial"
     },
     {
-      "total": 32949,
+      "total": 33052,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
@@ -27437,7 +27517,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 29664,
+      "total": 29759,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -27445,7 +27525,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 10163,
+      "total": 11752,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2026,
@@ -27453,7 +27533,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 7678,
+      "total": 7687,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
@@ -27461,7 +27541,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 5049,
+      "total": 5066,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2026,
@@ -27469,7 +27549,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1889,
+      "total": 1894,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2026,
@@ -27485,7 +27565,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1031,
+      "total": 1033,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2026,
@@ -27493,7 +27573,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 815,
+      "total": 820,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2026,
@@ -27501,7 +27581,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 808,
+      "total": 811,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -27509,7 +27589,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 683,
+      "total": 692,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2026,
@@ -27517,7 +27597,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 542,
+      "total": 510,
       "app_name": "autista",
       "service": "Solicitar Carteira de Autista",
       "year": 2026,
@@ -27525,9 +27605,25 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 431,
+      "total": 432,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
+      "year": 2026,
+      "month": 6,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 107,
+      "app_name": "cnh",
+      "service": "Solicitar Primeira Habilitação - CNH",
+      "year": 2026,
+      "month": 6,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 65,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
       "month": 6,
       "demand_channel": "Presencial"
@@ -27541,7 +27637,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 40,
+      "total": 52,
+      "app_name": "cnh",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "year": 2026,
+      "month": 6,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 44,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2026,
@@ -27549,39 +27653,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 31,
-      "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
-      "year": 2026,
-      "month": 6,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 29,
-      "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 6,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 14,
-      "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 6,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 12,
-      "app_name": "cnh",
-      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
-      "year": 2026,
-      "month": 6,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 12,
+      "total": 34,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -27589,7 +27661,23 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 10,
+      "total": 31,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 6,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 29,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 6,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 27,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -27597,23 +27685,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8,
-      "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 6,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 6,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 6,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 6,
+      "total": 26,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2026,
@@ -27621,7 +27693,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 4,
+      "total": 20,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 6,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 10,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -27629,47 +27709,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 3,
-      "app_name": "cnh",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2026,
-      "month": 6,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 3,
-      "app_name": "cnh",
-      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
-      "year": 2026,
-      "month": 6,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 3,
-      "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
-      "year": 2026,
-      "month": 6,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 3,
-      "app_name": "veiculo",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
-      "year": 2026,
-      "month": 6,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 2,
-      "app_name": "procon-consumidor",
-      "service": "Registrar Reclamação no Procon Estadual",
-      "year": 2026,
-      "month": 6,
-      "demand_channel": "App"
-    },
-    {
-      "total": 2,
+      "total": 9,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -27677,20 +27717,52 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1,
+      "total": 8,
       "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2026,
       "month": 6,
-      "demand_channel": "Não identificado"
+      "demand_channel": "Presencial"
     },
     {
-      "total": 1,
+      "total": 6,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2026,
       "month": 6,
       "demand_channel": "Presencial"
+    },
+    {
+      "total": 6,
+      "app_name": "cnh",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "year": 2026,
+      "month": 6,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 4,
+      "app_name": "cnh",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2026,
+      "month": 6,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 3,
+      "app_name": "veiculo",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2026,
+      "month": 6,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 3,
+      "app_name": "procon-consumidor",
+      "service": "Registrar Reclamação no Procon Estadual",
+      "year": 2026,
+      "month": 6,
+      "demand_channel": "App"
     },
     {
       "total": 1,
@@ -27701,7 +27773,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 58455,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 6,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 58966,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
@@ -27709,7 +27789,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 35768,
+      "total": 35898,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -27717,7 +27797,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 11436,
+      "total": 11457,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
@@ -27725,7 +27805,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 5310,
+      "total": 5330,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2026,
@@ -27733,7 +27813,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3737,
+      "total": 4547,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2026,
@@ -27741,7 +27821,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 2286,
+      "total": 2292,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2026,
@@ -27757,7 +27837,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1193,
+      "total": 1196,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2026,
@@ -27765,7 +27845,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1086,
+      "total": 1093,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2026,
@@ -27773,7 +27853,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 963,
+      "total": 964,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -27781,7 +27861,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 644,
+      "total": 612,
       "app_name": "autista",
       "service": "Solicitar Carteira de Autista",
       "year": 2026,
@@ -27789,7 +27869,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 476,
+      "total": 478,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2026,
@@ -27797,12 +27877,20 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 439,
+      "total": 451,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2026,
       "month": 7,
       "demand_channel": "Não identificado"
+    },
+    {
+      "total": 151,
+      "app_name": "cnh",
+      "service": "Solicitar Primeira Habilitação - CNH",
+      "year": 2026,
+      "month": 7,
+      "demand_channel": "Presencial"
     },
     {
       "total": 97,
@@ -27813,23 +27901,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 52,
-      "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
-      "year": 2026,
-      "month": 7,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 50,
-      "app_name": "divida-ativa",
-      "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
-      "year": 2026,
-      "month": 7,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 28,
+      "total": 66,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -27837,7 +27909,31 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 16,
+      "total": 58,
+      "app_name": "divida-ativa",
+      "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
+      "year": 2026,
+      "month": 7,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 36,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 7,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 36,
+      "app_name": "cnh",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "year": 2026,
+      "month": 7,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 35,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2026,
@@ -27845,9 +27941,41 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 13,
+      "total": 31,
       "app_name": "cnh",
-      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 7,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 30,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 7,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 26,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 7,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 22,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 7,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 15,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
       "month": 7,
       "demand_channel": "Digital"
@@ -27855,10 +27983,10 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 13,
       "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2026,
       "month": 7,
-      "demand_channel": "Digital"
+      "demand_channel": "Presencial"
     },
     {
       "total": 11,
@@ -27869,47 +27997,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 10,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 7,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 8,
-      "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 7,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 7,
-      "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 7,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 5,
-      "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 7,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 5,
-      "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 7,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 4,
+      "total": 9,
       "app_name": "cnh",
       "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2026,
@@ -27917,15 +28005,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3,
+      "total": 8,
       "app_name": "cnh",
-      "service": "Participar de Cursos de Capacitação e Eventos",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2026,
       "month": 7,
       "demand_channel": "Presencial"
     },
     {
-      "total": 2,
+      "total": 7,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -27943,13 +28031,13 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "service": "Solicitar Certidão de Condutor",
       "year": 2026,
       "month": 7,
       "demand_channel": "Presencial"
     },
     {
-      "total": 46151,
+      "total": 46049,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
@@ -27957,7 +28045,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 37957,
+      "total": 38001,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -27965,7 +28053,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 12973,
+      "total": 12876,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
@@ -27973,7 +28061,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 5141,
+      "total": 5163,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2026,
@@ -27981,7 +28069,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2953,
+      "total": 3830,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2026,
@@ -27989,7 +28077,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 2413,
+      "total": 2420,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2026,
@@ -28005,7 +28093,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1359,
+      "total": 1363,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2026,
@@ -28029,7 +28117,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 620,
+      "total": 639,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2026,
@@ -28037,7 +28125,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 617,
+      "total": 594,
       "app_name": "autista",
       "service": "Solicitar Carteira de Autista",
       "year": 2026,
@@ -28045,9 +28133,17 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 407,
+      "total": 412,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
+      "year": 2026,
+      "month": 8,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 143,
+      "app_name": "cnh",
+      "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2026,
       "month": 8,
       "demand_channel": "Presencial"
@@ -28061,63 +28157,23 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
+      "total": 52,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 8,
+      "demand_channel": "Presencial"
+    },
+    {
       "total": 40,
       "app_name": "cnh",
-      "service": "Solicitar Primeira Habilitação - CNH",
-      "year": 2026,
-      "month": 8,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 17,
-      "app_name": "divida-ativa",
-      "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
-      "year": 2026,
-      "month": 8,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 16,
-      "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 8,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 15,
-      "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2026,
       "month": 8,
       "demand_channel": "Presencial"
     },
     {
-      "total": 12,
-      "app_name": "cnh",
-      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
-      "year": 2026,
-      "month": 8,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 10,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 8,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 9,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 8,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 7,
+      "total": 30,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -28125,7 +28181,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 6,
+      "total": 26,
+      "app_name": "cnh",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "year": 2026,
+      "month": 8,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 22,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -28133,7 +28197,31 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 5,
+      "total": 21,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 8,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 21,
+      "app_name": "divida-ativa",
+      "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
+      "year": 2026,
+      "month": 8,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 19,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 8,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 15,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -28141,7 +28229,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4,
+      "total": 15,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 8,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 10,
       "app_name": "cnh",
       "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2026,
@@ -28149,7 +28245,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3,
+      "total": 9,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2026,
@@ -28157,12 +28253,20 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3,
+      "total": 7,
       "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2026,
       "month": 8,
-      "demand_channel": "Digital"
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 5,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 8,
+      "demand_channel": "Presencial"
     },
     {
       "total": 2,
@@ -28173,9 +28277,9 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 2,
+      "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2026,
       "month": 8,
       "demand_channel": "Presencial"
@@ -28190,14 +28294,6 @@ window.PAINEL_CIDADAO_DATA = {
     },
     {
       "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 8,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 1,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2026,
@@ -28205,7 +28301,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 13576,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 8,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 14033,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -28213,7 +28317,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 8944,
+      "total": 9716,
       "app_name": "veiculo",
       "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
@@ -28221,15 +28325,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 4649,
-      "app_name": "veiculo",
-      "service": "Emitir Comunicado de Venda de Veículo",
-      "year": 2026,
-      "month": 9,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 3799,
+      "total": 5828,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2026,
@@ -28237,7 +28333,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1743,
+      "total": 4740,
+      "app_name": "veiculo",
+      "service": "Emitir Comunicado de Venda de Veículo",
+      "year": 2026,
+      "month": 9,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 1827,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2026,
@@ -28245,7 +28349,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1492,
+      "total": 1602,
       "app_name": "cnd",
       "service": "Emitir Certidão Negativa de Débitos - CND",
       "year": 2026,
@@ -28253,7 +28357,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1057,
+      "total": 1082,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2026,
@@ -28261,15 +28365,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 635,
-      "app_name": "autista",
-      "service": "Solicitar Carteira de Autista",
-      "year": 2026,
-      "month": 9,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 618,
+      "total": 659,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2026,
@@ -28277,7 +28373,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 499,
+      "total": 568,
+      "app_name": "autista",
+      "service": "Solicitar Carteira de Autista",
+      "year": 2026,
+      "month": 9,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 510,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2026,
@@ -28285,7 +28389,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 433,
+      "total": 448,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -28293,7 +28397,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 334,
+      "total": 350,
       "app_name": "veiculo",
       "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2026,
@@ -28301,7 +28405,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 158,
+      "total": 172,
       "app_name": "veiculo",
       "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
       "year": 2026,
@@ -28309,7 +28413,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 57,
+      "total": 148,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2026,
@@ -28317,7 +28421,39 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 26,
+      "total": 51,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 9,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 30,
+      "app_name": "cnh",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "year": 2026,
+      "month": 9,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 30,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 9,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 29,
+      "app_name": "cnh",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "year": 2026,
+      "month": 9,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 28,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2026,
@@ -28325,7 +28461,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 14,
+      "total": 24,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -28333,23 +28469,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 14,
-      "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 9,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 12,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 9,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 12,
+      "total": 24,
       "app_name": "cnh",
       "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -28357,23 +28477,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 11,
-      "app_name": "cnh",
-      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
-      "year": 2026,
-      "month": 9,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 10,
-      "app_name": "divida-ativa",
-      "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
-      "year": 2026,
-      "month": 9,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 8,
+      "total": 18,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -28381,23 +28485,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 6,
-      "app_name": "cnh",
-      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
-      "year": 2026,
-      "month": 9,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 5,
-      "app_name": "cnh",
-      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 9,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 3,
+      "total": 15,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2026,
@@ -28405,7 +28493,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2,
+      "total": 13,
       "app_name": "cnh",
       "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -28413,7 +28501,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 2,
+      "total": 12,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -28421,20 +28509,44 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 1,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "total": 11,
+      "app_name": "divida-ativa",
+      "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2026,
       "month": 9,
       "demand_channel": "Não identificado"
     },
     {
-      "total": 1,
+      "total": 11,
       "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
       "month": 9,
-      "demand_channel": "Não identificado"
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 4,
+      "app_name": "cnh",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "year": 2026,
+      "month": 9,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 4,
+      "app_name": "cnh",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "year": 2026,
+      "month": 9,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 3,
+      "app_name": "cnh",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2026,
+      "month": 9,
+      "demand_channel": "Presencial"
     },
     {
       "total": 1,
@@ -28447,7 +28559,7 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
       "month": 9,
       "demand_channel": "Não identificado"
@@ -28463,13 +28575,21 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 1,
       "app_name": "cnh",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
       "month": 9,
-      "demand_channel": "Presencial"
+      "demand_channel": "Não identificado"
     },
     {
-      "total": 1511,
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 9,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 4130,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
       "year": 2026,
@@ -28477,7 +28597,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 952,
+      "total": 1784,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -28485,15 +28605,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 773,
-      "app_name": "autista",
-      "service": "Solicitar Carteira de Autista",
+      "total": 1713,
+      "app_name": "veiculo",
+      "service": "Emitir Comunicado de Venda de Veículo",
       "year": 2026,
       "month": 10,
-      "demand_channel": "Digital"
+      "demand_channel": "Presencial"
     },
     {
-      "total": 748,
+      "total": 1188,
       "app_name": "cnd",
       "service": "Emitir Certidão Negativa de Débitos - CND",
       "year": 2026,
@@ -28501,7 +28621,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 630,
+      "total": 885,
+      "app_name": "veiculo",
+      "service": "Emitir Comunicado de Venda de Veículo",
+      "year": 2026,
+      "month": 10,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 755,
       "app_name": "mt-saude",
       "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
       "year": 2026,
@@ -28509,23 +28637,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 576,
-      "app_name": "veiculo",
-      "service": "Emitir Comunicado de Venda de Veículo",
-      "year": 2026,
-      "month": 10,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 557,
-      "app_name": "veiculo",
-      "service": "Emitir Comunicado de Venda de Veículo",
+      "total": 633,
+      "app_name": "autista",
+      "service": "Solicitar Carteira de Autista",
       "year": 2026,
       "month": 10,
       "demand_channel": "Digital"
     },
     {
-      "total": 155,
+      "total": 296,
       "app_name": "veiculo",
       "service": "Solicitar Primeiro Emplacamento de Veículo",
       "year": 2026,
@@ -28533,15 +28653,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 81,
-      "app_name": "veiculo",
-      "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
-      "year": 2026,
-      "month": 10,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 66,
+      "total": 158,
       "app_name": "cnh",
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2026,
@@ -28549,15 +28661,23 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 42,
+      "total": 140,
       "app_name": "veiculo",
-      "service": "Solicitar Inclusão ou Baixa de Gravame",
+      "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
       "year": 2026,
       "month": 10,
       "demand_channel": "Presencial"
     },
     {
-      "total": 41,
+      "total": 88,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 10,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 71,
       "app_name": "cnh",
       "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -28565,15 +28685,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 38,
-      "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 10,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 35,
+      "total": 68,
       "app_name": "veiculo",
       "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
       "year": 2026,
@@ -28581,23 +28693,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 30,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 10,
-      "demand_channel": "Digital"
-    },
-    {
-      "total": 27,
-      "app_name": "cnh",
-      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "total": 66,
+      "app_name": "veiculo",
+      "service": "Solicitar Inclusão ou Baixa de Gravame",
       "year": 2026,
       "month": 10,
       "demand_channel": "Presencial"
     },
     {
-      "total": 25,
+      "total": 56,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Propriedade do Veículo",
       "year": 2026,
@@ -28605,7 +28709,39 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 22,
+      "total": 47,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 10,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 39,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 10,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 39,
+      "app_name": "cnh",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "year": 2026,
+      "month": 10,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 35,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 10,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 34,
       "app_name": "cnh",
       "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
       "year": 2026,
@@ -28613,23 +28749,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 18,
-      "app_name": "veiculo",
-      "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
-      "year": 2026,
-      "month": 10,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 15,
-      "app_name": "cnh",
-      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 10,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 15,
+      "total": 31,
       "app_name": "cnh",
       "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -28637,15 +28757,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Digital"
     },
     {
-      "total": 15,
-      "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 10,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 14,
+      "total": 28,
       "app_name": "divida-ativa",
       "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
       "year": 2026,
@@ -28653,9 +28765,33 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 12,
+      "total": 27,
+      "app_name": "veiculo",
+      "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
+      "year": 2026,
+      "month": 10,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 23,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 10,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 14,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 10,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 13,
+      "app_name": "cnh",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
       "year": 2026,
       "month": 10,
       "demand_channel": "Presencial"
@@ -28663,10 +28799,10 @@ window.PAINEL_CIDADAO_DATA = {
     {
       "total": 10,
       "app_name": "cnh",
-      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
       "year": 2026,
       "month": 10,
-      "demand_channel": "Não identificado"
+      "demand_channel": "Presencial"
     },
     {
       "total": 10,
@@ -28677,31 +28813,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Não identificado"
     },
     {
-      "total": 7,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 10,
-      "demand_channel": "Não identificado"
-    },
-    {
-      "total": 7,
-      "app_name": "cnh",
-      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
-      "year": 2026,
-      "month": 10,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 5,
-      "app_name": "cnh",
-      "service": "Solicitar Permissão Internacional para Dirigir - PID",
-      "year": 2026,
-      "month": 10,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 4,
+      "total": 9,
       "app_name": "cnh",
       "service": "Participar de Cursos de Capacitação e Eventos",
       "year": 2026,
@@ -28709,15 +28821,15 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3,
+      "total": 9,
       "app_name": "cnh",
-      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
       "year": 2026,
       "month": 10,
-      "demand_channel": "Presencial"
+      "demand_channel": "Não identificado"
     },
     {
-      "total": 3,
+      "total": 8,
       "app_name": "veiculo",
       "service": "Solicitar Transferência de Registro de Município do Veículo",
       "year": 2026,
@@ -28725,15 +28837,7 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 3,
-      "app_name": "cnh",
-      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
-      "year": 2026,
-      "month": 10,
-      "demand_channel": "Presencial"
-    },
-    {
-      "total": 1,
+      "total": 7,
       "app_name": "cnh",
       "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
@@ -28741,9 +28845,17 @@ window.PAINEL_CIDADAO_DATA = {
       "demand_channel": "Presencial"
     },
     {
-      "total": 1,
+      "total": 6,
       "app_name": "cnh",
-      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2026,
+      "month": 10,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 5,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
       "year": 2026,
       "month": 10,
       "demand_channel": "Não identificado"
@@ -28762,6 +28874,286 @@ window.PAINEL_CIDADAO_DATA = {
       "service": "Solicitar Primeira Habilitação - CNH",
       "year": 2026,
       "month": 10,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 10,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 989,
+      "app_name": "veiculo",
+      "service": "Solicitar Transferência de Propriedade do Veículo",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 931,
+      "app_name": "divida-ativa",
+      "service": "Negociar Débitos de IPVA e Licenciamento Inscritos em Dívida Ativa",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 865,
+      "app_name": "mt-saude",
+      "service": "Emitir 2ª Via de Fatura de Mensalidade ou Coparticipação ao Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 818,
+      "app_name": "autista",
+      "service": "Solicitar Carteira de Autista",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 783,
+      "app_name": "cnd",
+      "service": "Emitir Certidão Negativa de Débitos - CND",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 665,
+      "app_name": "veiculo",
+      "service": "Emitir Comunicado de Venda de Veículo",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 557,
+      "app_name": "veiculo",
+      "service": "Emitir Comunicado de Venda de Veículo",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 166,
+      "app_name": "veiculo",
+      "service": "Solicitar Primeiro Emplacamento de Veículo",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 119,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 103,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 82,
+      "app_name": "cnh",
+      "service": "Solicitar Primeira Habilitação - CNH",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 76,
+      "app_name": "veiculo",
+      "service": "Solicitar Segunda Via do Certificado de Registro de Veículo Eletrônico (CRV-E)",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 69,
+      "app_name": "veiculo",
+      "service": "Solicitar Transferência de Registro de Jurisdição (UF) do Veículo",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 62,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 55,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 43,
+      "app_name": "cnh",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 39,
+      "app_name": "veiculo",
+      "service": "Solicitar Inclusão ou Baixa de Gravame",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 36,
+      "app_name": "cnh",
+      "service": "Solicitar Carteira Nacional de Habilitação Definitiva - CNH",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 35,
+      "app_name": "cnh",
+      "service": "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 28,
+      "app_name": "veiculo",
+      "service": "Solicitar Transferência de Propriedade do Veículo",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Digital"
+    },
+    {
+      "total": 24,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 24,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 19,
+      "app_name": "cnh",
+      "service": "Solicitar Permissão Internacional para Dirigir - PID",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 10,
+      "app_name": "veiculo",
+      "service": "Solicitar Troca de Placa Veicular - PIV Mercosul",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 9,
+      "app_name": "cnh",
+      "service": "Solicitar Adição de Categoria na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 8,
+      "app_name": "cnh",
+      "service": "Participar de Cursos de Capacitação e Eventos",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 6,
+      "app_name": "cnh",
+      "service": "Solicitar Emissão do Extrato de Utilização do Plano de Assistência à Saúde dos Servidores do Estado",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 4,
+      "app_name": "veiculo",
+      "service": "Solicitar Transferência de Registro de Município do Veículo",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 4,
+      "app_name": "cnh",
+      "service": "Solicitar Reinicio de Processo de Carteira Nacional de Habilitação  - CNH",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 3,
+      "app_name": "divida-ativa",
+      "service": "Negociar Débitos Tributários ou Não Tributários Inscritos em Dívida Ativa",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 2,
+      "app_name": "cnh",
+      "service": "Solicitar Alteração de Dados na Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Renovação da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Não identificado"
+    },
+    {
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Certidão de Condutor",
+      "year": 2026,
+      "month": 11,
+      "demand_channel": "Presencial"
+    },
+    {
+      "total": 1,
+      "app_name": "cnh",
+      "service": "Solicitar Mudança de Categoria da Carteira Nacional de Habilitação - CNH",
+      "year": 2026,
+      "month": 11,
       "demand_channel": "Não identificado"
     }
   ]
